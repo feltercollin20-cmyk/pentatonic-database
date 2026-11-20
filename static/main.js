@@ -157,26 +157,41 @@ function getSetMidiSequence(set) {
   return getSetMidiSequenceFromPcs(getSetPcs(set));
 }
 
-function getChordMidiSequence(chordTones) {
-  const tones = new Set(chordTones || []);
-  const prioritized = [];
-  if (tones.has('1')) prioritized.push('1');
-  if (tones.has('3')) prioritized.push('3');
-  else if (tones.has('b3')) prioritized.push('b3');
-  if (tones.has('5')) prioritized.push('5');
-  else if (tones.has('b5')) prioritized.push('b5');
-  else if (tones.has('#5')) prioritized.push('#5');
-  if (tones.has('7')) prioritized.push('7');
-  else if (tones.has('maj7')) prioritized.push('maj7');
-  else if (tones.has('b7')) prioritized.push('b7');
-  else if (tones.has('bb7')) prioritized.push('bb7');
+function getChordMidiSequence(bassName, chordSymbol) {
+  const symbolMatch = (chordSymbol || '').match(/^([A-G](?:b|#)?)(.*)$/);
+  const bassPitchClasses = {
+    C: 0, 'B#': 0, 'C#': 1, Db: 1, D: 2, 'D#': 3, Eb: 3,
+    E: 4, Fb: 4, 'E#': 5, F: 5, 'F#': 6, Gb: 6, G: 7,
+    'G#': 8, Ab: 8, A: 9, 'A#': 10, Bb: 10, B: 11, Cb: 11
+  };
+  const bassPitchClass = bassPitchClasses[bassName] ?? (symbolMatch ? bassPitchClasses[symbolMatch[1]] : null);
+  if (bassPitchClass === null || !symbolMatch) return [];
 
-  const chordRootMidi = 48; // C3
-  const chordMidi = prioritized
-    .map(tone => getPitchClassForDegree(tone))
-    .filter(pc => pc !== null)
-    .map(pc => chordRootMidi + pc);
-  return [...new Set(chordMidi)].sort((a, b) => a - b);
+  const suffix = symbolMatch[2].split('(')[0].replace(/\s+/g, '').toLowerCase();
+  const extensions = (chordSymbol.match(/\(([^)]*)\)/)?.[1] || '')
+    .split(',')
+    .map(extension => extension.trim().toLowerCase());
+  const isSuspendedDiminished = suffix.startsWith('susdiminished');
+  const isDiminished = !isSuspendedDiminished && (suffix.startsWith('°') || suffix.startsWith('dim'));
+  const isMinor = !isDiminished && suffix.startsWith('m') && !suffix.startsWith('maj');
+  const isAugmented = suffix.startsWith('+');
+  const isSuspended = suffix.startsWith('sus');
+
+  let intervals = isSuspendedDiminished ? [0, 5, 6]
+    : isDiminished ? [0, 3, 6]
+      : isMinor ? [0, 3, 7]
+        : isAugmented ? [0, 4, 8]
+          : isSuspended ? [0, 5, 7]
+            : [0, 4, 7];
+
+  if (suffix.includes('maj7')) intervals.push(11);
+  else if (isDiminished && /^(?:°7|dim7)/.test(suffix)) intervals.push(9);
+  else if (suffix.includes('7')) intervals.push(10);
+  if (extensions.includes('addmaj7')) intervals.push(11);
+
+  const bassMidi = 48 + bassPitchClass - (bassPitchClass > 5 ? 12 : 0);
+  const chordNotes = [...new Set(intervals)].sort((a, b) => a - b).map(interval => bassMidi + interval);
+  return [bassMidi - 12, ...chordNotes];
 }
 
 function playRhodesNote(context, destination, frequency, startTime, duration, gainScale = 1) {
@@ -330,7 +345,7 @@ function playSetCollection(set, button) {
   }, releaseDelayMs);
 }
 
-function playSuperimpositionCollection(setPcs, chordTones, button) {
+function playSuperimpositionCollection(setPcs, bassName, chordSymbol, button) {
   const context = ensureAudioContext();
   if (!context) return;
 
@@ -351,7 +366,7 @@ function playSuperimpositionCollection(setPcs, chordTones, button) {
   const startTime = context.currentTime + 0.03;
   const holdDuration = (sequence.length * noteStep) + 0.8;
 
-  const chordMidi = getChordMidiSequence(chordTones);
+  const chordMidi = getChordMidiSequence(bassName, chordSymbol);
   chordMidi.forEach(midi => {
     const chordNodes = playRhodesNote(context, context.destination, midiToFrequency(midi), startTime, holdDuration, 0.9);
     scheduledNodes.push(...chordNodes);
@@ -652,8 +667,8 @@ function renderVoicingsTable(voicings, query, setPcs) {
     const bassName = v.bass_name || v.bass_note;
     const scaleDegree = v.inversion || '—';
     const collections = getVoicingCollections(v).join(', ');
-    const chordData = encodeURIComponent((v.chord_tones || []).join(','));
-    return `<tr><td><button type="button" class="set-play-button voicing-play-button" data-set-pcs="${serializedPcs}" data-chord-tones="${chordData}" title="Play chord then pentatonic run" aria-label="Play superimposition">${getSpeakerIconSvg()}</button></td><td>${bassName}</td><td>${scaleDegree}</td><td>${join(v.chord_tones)}</td><td>${getDisplayedChordSymbol(v)}</td><td>${collections || '—'}</td></tr>`;
+    const chordSymbol = encodeURIComponent(v.chord_symbol || '');
+    return `<tr><td><button type="button" class="set-play-button voicing-play-button" data-set-pcs="${serializedPcs}" data-bass-name="${bassName}" data-chord-symbol="${chordSymbol}" title="Play chord then pentatonic run" aria-label="Play superimposition">${getSpeakerIconSvg()}</button></td><td>${bassName}</td><td>${scaleDegree}</td><td>${join(v.chord_tones)}</td><td>${getDisplayedChordSymbol(v)}</td><td>${collections || '—'}</td></tr>`;
   }).join('\n');
   return `<table class="voicings-table"><thead><tr><th>Play</th><th>Bass</th><th>Scale Degree</th><th>Chord Tones</th><th>Chord Symbols</th><th>Collections</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
@@ -779,12 +794,10 @@ document.addEventListener('DOMContentLoaded', ()=>{
         .split('-')
         .map(value => Number(value))
         .filter(value => Number.isFinite(value));
-      const chordTones = decodeURIComponent(button.dataset.chordTones || '')
-        .split(',')
-        .map(value => value.trim())
-        .filter(Boolean);
+      const bassName = button.dataset.bassName || '';
+      const chordSymbol = decodeURIComponent(button.dataset.chordSymbol || '');
 
-      playSuperimpositionCollection(pcs, chordTones, button);
+      playSuperimpositionCollection(pcs, bassName, chordSymbol, button);
     });
   }
 
