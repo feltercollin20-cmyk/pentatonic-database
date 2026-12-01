@@ -1136,7 +1136,7 @@
           "addmaj7",
           "4"
         ],
-        "chord_symbol": "E+7(13, addmaj7)",
+        "chord_symbol": "E+11(13, addmaj7)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -2586,7 +2586,7 @@
           "1",
           "4"
         ],
-        "chord_symbol": "E+7(13)",
+        "chord_symbol": "E+11(13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -3569,7 +3569,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "C+(b9)",
+        "chord_symbol": "C+(b9, 11)",
         "bass_note": 0,
         "superset_collections": []
       },
@@ -3832,7 +3832,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "E+7(b9, 13)",
+        "chord_symbol": "E+11(b9, 13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -4829,7 +4829,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Db+maj7(b9)",
+        "chord_symbol": "Db+maj7(b9, 11)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -4871,7 +4871,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "E+7(13)",
+        "chord_symbol": "E+11(13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -5878,7 +5878,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "D+7(addmaj7)",
+        "chord_symbol": "D+11(addmaj7)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -6724,7 +6724,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Eb+7(13, addmaj7)",
+        "chord_symbol": "Eb+11(13, addmaj7)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -6945,7 +6945,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+7(#11, 13)",
+        "chord_symbol": "E+11(#11, 13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -7609,7 +7609,7 @@
           "13",
           "b7"
         ],
-        "chord_symbol": "G+7(#11, 13)",
+        "chord_symbol": "G+11(#11, 13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -7828,7 +7828,7 @@
           "13",
           "maj7"
         ],
-        "chord_symbol": "G+maj7(#11, 13)",
+        "chord_symbol": "G+maj7(11, #11, 13)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -8057,7 +8057,7 @@
           "6",
           "1"
         ],
-        "chord_symbol": "G+(#11, 6)",
+        "chord_symbol": "G+(11, #11, 6)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -8277,7 +8277,7 @@
           "6",
           "b9"
         ],
-        "chord_symbol": "G+(b9, #11, 6)",
+        "chord_symbol": "G+(b9, 11, #11, 6)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -8498,7 +8498,7 @@
           "6",
           "9"
         ],
-        "chord_symbol": "G+(6/9, #11)",
+        "chord_symbol": "G+(6/9, 11, #11)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -9162,7 +9162,7 @@
           "b7",
           "addmaj7"
         ],
-        "chord_symbol": "G+7(#11, addmaj7)",
+        "chord_symbol": "G+11(#11, addmaj7)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -9393,7 +9393,7 @@
           "b7",
           "1"
         ],
-        "chord_symbol": "G+7(#11)",
+        "chord_symbol": "G+11(#11)",
         "bass_note": 7,
         "superset_collections": [
           "Locrian"
@@ -9629,7 +9629,7 @@
           "b7",
           "b9"
         ],
-        "chord_symbol": "G+7(b9, #11)",
+        "chord_symbol": "G+11(b9, #11)",
         "bass_note": 7,
         "superset_collections": [
           "Locrian"
@@ -9815,7 +9815,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "E+maj7(b9, 13)",
+        "chord_symbol": "E+maj7(b9, 11, 13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -9857,7 +9857,7 @@
           "b7",
           "9"
         ],
-        "chord_symbol": "G+7(9, #11)",
+        "chord_symbol": "G+11(#11)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -10526,7 +10526,7 @@
           "maj7",
           "1"
         ],
-        "chord_symbol": "G+maj7(#11)",
+        "chord_symbol": "G+maj7(11, #11)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -10754,7 +10754,7 @@
           "maj7",
           "b9"
         ],
-        "chord_symbol": "G+maj7(b9, #11)",
+        "chord_symbol": "G+maj7(b9, 11, #11)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -10896,7 +10896,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Db+maj7(9)",
+        "chord_symbol": "Db+maj7(11)",
         "bass_note": 1,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -10988,7 +10988,7 @@
           "maj7",
           "9"
         ],
-        "chord_symbol": "G+maj7(9, #11)",
+        "chord_symbol": "G+maj7(9, 11, #11)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -11668,7 +11668,7 @@
           "1",
           "b9"
         ],
-        "chord_symbol": "G+(b9, #11)",
+        "chord_symbol": "G+(b9, 11, #11)",
         "bass_note": 7,
         "superset_collections": [
           "Locrian"
@@ -11902,7 +11902,7 @@
           "1",
           "9"
         ],
-        "chord_symbol": "G+(9, #11)",
+        "chord_symbol": "G+(9, 11, #11)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -12057,7 +12057,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "D+7(b9, addmaj7)",
+        "chord_symbol": "D+11(b9, addmaj7)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -12573,7 +12573,7 @@
           "b9",
           "9"
         ],
-        "chord_symbol": "G+(b9, #11)",
+        "chord_symbol": "G+(b9, 11, #11)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -12970,7 +12970,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Eb+7(13)",
+        "chord_symbol": "Eb+11(13)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -13199,7 +13199,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+maj7(#11, 13)",
+        "chord_symbol": "E+maj7(11, #11, 13)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -14141,7 +14141,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "B+(b9, #11)",
+        "chord_symbol": "B+(b9, 11, #11)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -14461,7 +14461,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "E+(b9, 6)",
+        "chord_symbol": "E+(b9, 11, 6)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -15533,7 +15533,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "E+(6/9)",
+        "chord_symbol": "E+(6/9, 11)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -16295,7 +16295,7 @@
           "#5",
           "6"
         ],
-        "chord_symbol": "B+(b9, 6)",
+        "chord_symbol": "B+(b9, 11, 6)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -16523,7 +16523,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "B+7(b9)",
+        "chord_symbol": "B+11(b9)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -16614,7 +16614,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "D+7(9, addmaj7)",
+        "chord_symbol": "D+11(addmaj7)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -16753,7 +16753,7 @@
           "#5",
           "maj7"
         ],
-        "chord_symbol": "B+maj7(b9)",
+        "chord_symbol": "B+maj7(b9, 11)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -16964,7 +16964,7 @@
           "#5",
           "1"
         ],
-        "chord_symbol": "B+(b9)",
+        "chord_symbol": "B+(b9, 11)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -17483,7 +17483,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Eb+7(b9, 13)",
+        "chord_symbol": "Eb+11(b9, 13)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -17712,7 +17712,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+(#11, 6)",
+        "chord_symbol": "E+(11, #11, 6)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -18502,7 +18502,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "C+(b9, #11)",
+        "chord_symbol": "C+(b9, 11, #11)",
         "bass_note": 0,
         "superset_collections": [
           "Locrian"
@@ -18790,7 +18790,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "E+(b9, 6)",
+        "chord_symbol": "E+(b9, 11, 6)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -20274,7 +20274,7 @@
           "#5",
           "6"
         ],
-        "chord_symbol": "C+(b9, 6)",
+        "chord_symbol": "C+(b9, 11, 6)",
         "bass_note": 0,
         "superset_collections": []
       },
@@ -20485,7 +20485,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "C+7(b9)",
+        "chord_symbol": "C+11(b9)",
         "bass_note": 0,
         "superset_collections": [
           "Phrygian",
@@ -20722,7 +20722,7 @@
           "#5",
           "maj7"
         ],
-        "chord_symbol": "C+maj7(b9)",
+        "chord_symbol": "C+maj7(b9, 11)",
         "bass_note": 0,
         "superset_collections": []
       },
@@ -20764,7 +20764,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Eb+7(13)",
+        "chord_symbol": "Eb+11(13)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -20988,7 +20988,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+(b9, #11, 6)",
+        "chord_symbol": "E+(b9, 11, #11, 6)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -21780,7 +21780,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "Db+maj7(#11)",
+        "chord_symbol": "Db+maj7(11, #11)",
         "bass_note": 1,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -23137,7 +23137,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+(6/9, #11)",
+        "chord_symbol": "E+(6/9, 11, #11)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -23315,7 +23315,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "Db+7(addmaj7)",
+        "chord_symbol": "Db+11(addmaj7)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -23958,7 +23958,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "D+7(#11, addmaj7)",
+        "chord_symbol": "D+11(#11, addmaj7)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -24831,7 +24831,7 @@
           "#5",
           "13"
         ],
-        "chord_symbol": "D+7(13, addmaj7)",
+        "chord_symbol": "D+11(13, addmaj7)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -25259,7 +25259,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "Eb+7(#11, 13)",
+        "chord_symbol": "Eb+11(#11, 13)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -26729,7 +26729,7 @@
           "1",
           "4"
         ],
-        "chord_symbol": "E+7(addmaj7)",
+        "chord_symbol": "E+11(addmaj7)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -27173,7 +27173,7 @@
           "b7",
           "4"
         ],
-        "chord_symbol": "Gb+7(#11, 13)",
+        "chord_symbol": "Gb+11(#11, 13)",
         "bass_note": 6,
         "superset_collections": []
       },
@@ -28078,7 +28078,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "E+7(b9, addmaj7)",
+        "chord_symbol": "E+11(b9, addmaj7)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -28594,7 +28594,7 @@
           "maj7",
           "4"
         ],
-        "chord_symbol": "Gb+maj7(#11, 13)",
+        "chord_symbol": "Gb+maj7(11, #11, 13)",
         "bass_note": 6,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -29186,7 +29186,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Db+maj7(b9)",
+        "chord_symbol": "Db+maj7(b9, 11)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -29233,7 +29233,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "E+7(9, addmaj7)",
+        "chord_symbol": "E+11(addmaj7)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -29710,7 +29710,7 @@
           "1",
           "4"
         ],
-        "chord_symbol": "Gb+(#11, 6)",
+        "chord_symbol": "Gb+(11, #11, 6)",
         "bass_note": 6,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -30348,7 +30348,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "D+7(b9)",
+        "chord_symbol": "D+11(b9)",
         "bass_note": 2,
         "superset_collections": [
           "Phrygian",
@@ -30641,7 +30641,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "Gb+(b9, #11, 6)",
+        "chord_symbol": "Gb+(b9, 11, #11, 6)",
         "bass_note": 6,
         "superset_collections": []
       },
@@ -31319,7 +31319,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "Gb+(6/9, #11)",
+        "chord_symbol": "Gb+(6/9, 11, #11)",
         "bass_note": 6,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -31515,7 +31515,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+7(#11, addmaj7)",
+        "chord_symbol": "E+11(#11, addmaj7)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -32851,7 +32851,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "E+7(b9)",
+        "chord_symbol": "E+11(b9)",
         "bass_note": 4,
         "superset_collections": [
           "Phrygian",
@@ -33350,7 +33350,7 @@
           "addmaj7",
           "4"
         ],
-        "chord_symbol": "Gb+7(#11, addmaj7)",
+        "chord_symbol": "Gb+11(#11, addmaj7)",
         "bass_note": 6,
         "superset_collections": []
       },
@@ -34009,7 +34009,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "E+7(9)",
+        "chord_symbol": "E+11",
         "bass_note": 4,
         "superset_collections": [
           "Aeolian"
@@ -34496,7 +34496,7 @@
           "1",
           "4"
         ],
-        "chord_symbol": "Gb+7(#11)",
+        "chord_symbol": "Gb+11(#11)",
         "bass_note": 6,
         "superset_collections": [
           "Locrian"
@@ -35134,7 +35134,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "D+7(9)",
+        "chord_symbol": "D+11",
         "bass_note": 2,
         "superset_collections": [
           "Aeolian"
@@ -35432,7 +35432,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "Gb+7(b9, #11)",
+        "chord_symbol": "Gb+11(b9, #11)",
         "bass_note": 6,
         "superset_collections": [
           "Locrian"
@@ -36056,7 +36056,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Eb+maj7(b9, 13)",
+        "chord_symbol": "Eb+maj7(b9, 11, 13)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -36098,7 +36098,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "Gb+7(9, #11)",
+        "chord_symbol": "Gb+11(#11)",
         "bass_note": 6,
         "superset_collections": []
       },
@@ -36286,7 +36286,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+7(#11)",
+        "chord_symbol": "E+11(#11)",
         "bass_note": 4,
         "superset_collections": [
           "Locrian"
@@ -37111,7 +37111,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "C+(9, #11)",
+        "chord_symbol": "C+(9, 11, #11)",
         "bass_note": 0,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -37403,7 +37403,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "E+7(b9)",
+        "chord_symbol": "E+11(b9)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -37876,7 +37876,7 @@
           "1",
           "4"
         ],
-        "chord_symbol": "Gb+maj7(#11)",
+        "chord_symbol": "Gb+maj7(11, #11)",
         "bass_note": 6,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -38851,7 +38851,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "Gb+maj7(b9, #11)",
+        "chord_symbol": "Gb+maj7(b9, 11, #11)",
         "bass_note": 6,
         "superset_collections": []
       },
@@ -38993,7 +38993,7 @@
           "#5",
           "6"
         ],
-        "chord_symbol": "C+(6/9)",
+        "chord_symbol": "C+(6/9, 11)",
         "bass_note": 0,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -39223,7 +39223,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "C+7(9)",
+        "chord_symbol": "C+11",
         "bass_note": 0,
         "superset_collections": [
           "Aeolian"
@@ -39457,7 +39457,7 @@
           "#5",
           "maj7"
         ],
-        "chord_symbol": "C+maj7(9)",
+        "chord_symbol": "C+maj7(11)",
         "bass_note": 0,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -39549,7 +39549,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "Gb+maj7(9, #11)",
+        "chord_symbol": "Gb+maj7(9, 11, #11)",
         "bass_note": 6,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -39749,7 +39749,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+7(b9, #11)",
+        "chord_symbol": "E+11(b9, #11)",
         "bass_note": 4,
         "superset_collections": [
           "Locrian"
@@ -40600,7 +40600,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "Db+maj7(b9, #11)",
+        "chord_symbol": "Db+maj7(b9, 11, #11)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -41122,7 +41122,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "Gb+(b9, #11)",
+        "chord_symbol": "Gb+(b9, 11, #11)",
         "bass_note": 6,
         "superset_collections": [
           "Locrian"
@@ -41809,7 +41809,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "Gb+(9, #11)",
+        "chord_symbol": "Gb+(9, 11, #11)",
         "bass_note": 6,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -41958,7 +41958,7 @@
           "#5",
           "13"
         ],
-        "chord_symbol": "Db+maj7(b9, 13)",
+        "chord_symbol": "Db+maj7(b9, 11, 13)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -42000,7 +42000,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+7(9, #11)",
+        "chord_symbol": "E+11(#11)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -42177,7 +42177,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "Db+7(b9, addmaj7)",
+        "chord_symbol": "Db+11(b9, addmaj7)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -42853,7 +42853,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "D+7(#11)",
+        "chord_symbol": "D+11(#11)",
         "bass_note": 2,
         "superset_collections": [
           "Locrian"
@@ -43138,7 +43138,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "Gb+(b9, #11)",
+        "chord_symbol": "Gb+(b9, 11, #11)",
         "bass_note": 6,
         "superset_collections": []
       },
@@ -43774,7 +43774,7 @@
           "#5",
           "13"
         ],
-        "chord_symbol": "D+7(13)",
+        "chord_symbol": "D+11(13)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -44208,7 +44208,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "Eb+maj7(#11, 13)",
+        "chord_symbol": "Eb+maj7(11, #11, 13)",
         "bass_note": 3,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -44901,7 +44901,7 @@
           "b7",
           "addmaj7"
         ],
-        "chord_symbol": "G+7(13, addmaj7)",
+        "chord_symbol": "G+11(13, addmaj7)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -45108,7 +45108,7 @@
           "b7",
           "1"
         ],
-        "chord_symbol": "G+7(13)",
+        "chord_symbol": "G+11(13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -45315,7 +45315,7 @@
           "b7",
           "b9"
         ],
-        "chord_symbol": "G+7(b9, 13)",
+        "chord_symbol": "G+11(b9, 13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -45480,7 +45480,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "E+maj7(b9)",
+        "chord_symbol": "E+maj7(b9, 11)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -45522,7 +45522,7 @@
           "b7",
           "9"
         ],
-        "chord_symbol": "G+7(13)",
+        "chord_symbol": "G+11(13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -46200,7 +46200,7 @@
           "#5",
           "6"
         ],
-        "chord_symbol": "Bb+(6/9, #11)",
+        "chord_symbol": "Bb+(6/9, 11, #11)",
         "bass_note": 10,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -46374,7 +46374,7 @@
           "maj7",
           "b9"
         ],
-        "chord_symbol": "G+maj7(b9, 13)",
+        "chord_symbol": "G+maj7(b9, 11, 13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -46416,7 +46416,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "Bb+7(9, #11)",
+        "chord_symbol": "Bb+11(#11)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -46550,7 +46550,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "E+maj7(9)",
+        "chord_symbol": "E+maj7(11)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -46642,7 +46642,7 @@
           "#5",
           "maj7"
         ],
-        "chord_symbol": "Bb+maj7(9, #11)",
+        "chord_symbol": "Bb+maj7(9, 11, #11)",
         "bass_note": 10,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -46871,7 +46871,7 @@
           "#5",
           "1"
         ],
-        "chord_symbol": "Bb+(9, #11)",
+        "chord_symbol": "Bb+(9, 11, #11)",
         "bass_note": 10,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -47086,7 +47086,7 @@
           "#5",
           "b9"
         ],
-        "chord_symbol": "Bb+(b9, #11)",
+        "chord_symbol": "Bb+(b9, 11, #11)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -47255,7 +47255,7 @@
           "1",
           "b9"
         ],
-        "chord_symbol": "G+(b9, 6)",
+        "chord_symbol": "G+(b9, 11, 6)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -47476,7 +47476,7 @@
           "1",
           "9"
         ],
-        "chord_symbol": "G+(6/9)",
+        "chord_symbol": "G+(6/9, 11)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -47629,7 +47629,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "D+7(b9)",
+        "chord_symbol": "D+11(b9)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -48132,7 +48132,7 @@
           "b9",
           "9"
         ],
-        "chord_symbol": "G+(b9, 6)",
+        "chord_symbol": "G+(b9, 11, 6)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -48501,7 +48501,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Eb+(b9, 6)",
+        "chord_symbol": "Eb+(b9, 11, 6)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -48731,7 +48731,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+maj7(#11)",
+        "chord_symbol": "E+maj7(11, #11)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -49413,7 +49413,7 @@
           "addmaj7",
           "1"
         ],
-        "chord_symbol": "G+7(addmaj7)",
+        "chord_symbol": "G+11(addmaj7)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -49640,7 +49640,7 @@
           "addmaj7",
           "b9"
         ],
-        "chord_symbol": "G+7(b9, addmaj7)",
+        "chord_symbol": "G+11(b9, addmaj7)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -49834,7 +49834,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "E+maj7(b9)",
+        "chord_symbol": "E+maj7(b9, 11)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -49881,7 +49881,7 @@
           "addmaj7",
           "9"
         ],
-        "chord_symbol": "G+7(9, addmaj7)",
+        "chord_symbol": "G+11(addmaj7)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -50582,7 +50582,7 @@
           "1",
           "b9"
         ],
-        "chord_symbol": "G+7(b9)",
+        "chord_symbol": "G+11(b9)",
         "bass_note": 7,
         "superset_collections": [
           "Phrygian",
@@ -50819,7 +50819,7 @@
           "1",
           "9"
         ],
-        "chord_symbol": "G+7(9)",
+        "chord_symbol": "G+11",
         "bass_note": 7,
         "superset_collections": [
           "Aeolian"
@@ -51516,7 +51516,7 @@
           "b9",
           "9"
         ],
-        "chord_symbol": "G+7(b9)",
+        "chord_symbol": "G+11(b9)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -51935,7 +51935,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Eb+(6/9)",
+        "chord_symbol": "Eb+(6/9, 11)",
         "bass_note": 3,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -52181,7 +52181,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+maj7(b9, #11)",
+        "chord_symbol": "E+maj7(b9, 11, #11)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -52890,7 +52890,7 @@
           "1",
           "b9"
         ],
-        "chord_symbol": "G+maj7(b9)",
+        "chord_symbol": "G+maj7(b9, 11)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -52932,7 +52932,7 @@
           "13",
           "b7"
         ],
-        "chord_symbol": "Bb+7(13)",
+        "chord_symbol": "Bb+11(13)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -53016,7 +53016,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "Db+maj7(9, #11)",
+        "chord_symbol": "Db+maj7(9, 11, #11)",
         "bass_note": 1,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -53109,7 +53109,7 @@
           "1",
           "9"
         ],
-        "chord_symbol": "G+maj7(9)",
+        "chord_symbol": "G+maj7(11)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -53384,7 +53384,7 @@
           "6",
           "1"
         ],
-        "chord_symbol": "Bb+(6/9)",
+        "chord_symbol": "Bb+(6/9, 11)",
         "bass_note": 10,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -53599,7 +53599,7 @@
           "6",
           "b9"
         ],
-        "chord_symbol": "Bb+(b9, 6)",
+        "chord_symbol": "Bb+(b9, 11, 6)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -53778,7 +53778,7 @@
           "b9",
           "9"
         ],
-        "chord_symbol": "G+maj7(b9)",
+        "chord_symbol": "G+maj7(b9, 11)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -53825,7 +53825,7 @@
           "b7",
           "addmaj7"
         ],
-        "chord_symbol": "Bb+7(9, addmaj7)",
+        "chord_symbol": "Bb+11(addmaj7)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -54055,7 +54055,7 @@
           "b7",
           "1"
         ],
-        "chord_symbol": "Bb+7(9)",
+        "chord_symbol": "Bb+11",
         "bass_note": 10,
         "superset_collections": [
           "Aeolian"
@@ -54290,7 +54290,7 @@
           "b7",
           "b9"
         ],
-        "chord_symbol": "Bb+7(b9)",
+        "chord_symbol": "Bb+11(b9)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -54426,7 +54426,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+maj7(9, #11)",
+        "chord_symbol": "E+maj7(9, 11, #11)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -54519,7 +54519,7 @@
           "maj7",
           "1"
         ],
-        "chord_symbol": "Bb+maj7(9)",
+        "chord_symbol": "Bb+maj7(11)",
         "bass_note": 10,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -54610,7 +54610,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "Db+7(9, addmaj7)",
+        "chord_symbol": "Db+11(addmaj7)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -54749,7 +54749,7 @@
           "maj7",
           "b9"
         ],
-        "chord_symbol": "Bb+maj7(b9)",
+        "chord_symbol": "Bb+maj7(b9, 11)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -54962,7 +54962,7 @@
           "1",
           "b9"
         ],
-        "chord_symbol": "Bb+(b9)",
+        "chord_symbol": "Bb+(b9, 11)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -55127,7 +55127,7 @@
           "b9",
           "9"
         ],
-        "chord_symbol": "G+(b9)",
+        "chord_symbol": "G+(b9, 11)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -55269,7 +55269,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "D+7(b9, #11)",
+        "chord_symbol": "D+11(b9, #11)",
         "bass_note": 2,
         "superset_collections": [
           "Locrian"
@@ -56173,7 +56173,7 @@
           "#5",
           "13"
         ],
-        "chord_symbol": "D+7(b9, 13)",
+        "chord_symbol": "D+11(b9, 13)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -56607,7 +56607,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "Eb+(#11, 6)",
+        "chord_symbol": "Eb+(11, #11, 6)",
         "bass_note": 3,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -57676,7 +57676,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "E+(b9)",
+        "chord_symbol": "E+(b9, 11)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -58398,7 +58398,7 @@
           "#5",
           "6"
         ],
-        "chord_symbol": "B+(b9, #11, 6)",
+        "chord_symbol": "B+(b9, 11, #11, 6)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -58630,7 +58630,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "B+7(b9, #11)",
+        "chord_symbol": "B+11(b9, #11)",
         "bass_note": 11,
         "superset_collections": [
           "Locrian"
@@ -58866,7 +58866,7 @@
           "#5",
           "maj7"
         ],
-        "chord_symbol": "B+maj7(b9, #11)",
+        "chord_symbol": "B+maj7(b9, 11, #11)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -59097,7 +59097,7 @@
           "#5",
           "1"
         ],
-        "chord_symbol": "B+(b9, #11)",
+        "chord_symbol": "B+(b9, 11, #11)",
         "bass_note": 11,
         "superset_collections": [
           "Locrian"
@@ -59621,7 +59621,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Eb+(b9, 6)",
+        "chord_symbol": "Eb+(b9, 11, 6)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -59852,7 +59852,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+(b9, #11)",
+        "chord_symbol": "E+(b9, 11, #11)",
         "bass_note": 4,
         "superset_collections": [
           "Locrian"
@@ -62086,7 +62086,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+(9, #11)",
+        "chord_symbol": "E+(9, 11, #11)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -62856,7 +62856,7 @@
           "13",
           "b7"
         ],
-        "chord_symbol": "B+7(b9, 13)",
+        "chord_symbol": "B+11(b9, 13)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -62937,7 +62937,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "D+7(9, #11)",
+        "chord_symbol": "D+11(#11)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -63067,7 +63067,7 @@
           "13",
           "maj7"
         ],
-        "chord_symbol": "B+maj7(b9, 13)",
+        "chord_symbol": "B+maj7(b9, 11, 13)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -63279,7 +63279,7 @@
           "6",
           "1"
         ],
-        "chord_symbol": "B+(b9, 6)",
+        "chord_symbol": "B+(b9, 11, 6)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -63516,7 +63516,7 @@
           "b7",
           "addmaj7"
         ],
-        "chord_symbol": "B+7(b9, addmaj7)",
+        "chord_symbol": "B+11(b9, addmaj7)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -63754,7 +63754,7 @@
           "b7",
           "1"
         ],
-        "chord_symbol": "B+7(b9)",
+        "chord_symbol": "B+11(b9)",
         "bass_note": 11,
         "superset_collections": [
           "Phrygian",
@@ -63846,7 +63846,7 @@
           "#5",
           "13"
         ],
-        "chord_symbol": "D+7(13)",
+        "chord_symbol": "D+11(13)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -63972,7 +63972,7 @@
           "maj7",
           "1"
         ],
-        "chord_symbol": "B+maj7(b9)",
+        "chord_symbol": "B+maj7(b9, 11)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -64277,7 +64277,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "Eb+(b9, #11, 6)",
+        "chord_symbol": "Eb+(b9, 11, #11, 6)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -65692,7 +65692,7 @@
           "#5",
           "6"
         ],
-        "chord_symbol": "C+(#11, 6)",
+        "chord_symbol": "C+(11, #11, 6)",
         "bass_note": 0,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -65920,7 +65920,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "C+7(#11)",
+        "chord_symbol": "C+11(#11)",
         "bass_note": 0,
         "superset_collections": [
           "Locrian"
@@ -66152,7 +66152,7 @@
           "#5",
           "maj7"
         ],
-        "chord_symbol": "C+maj7(#11)",
+        "chord_symbol": "C+maj7(11, #11)",
         "bass_note": 0,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -66434,7 +66434,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+(b9, #11)",
+        "chord_symbol": "E+(b9, 11, #11)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -68365,7 +68365,7 @@
           "13",
           "b7"
         ],
-        "chord_symbol": "C+7(13)",
+        "chord_symbol": "C+11(13)",
         "bass_note": 0,
         "superset_collections": []
       },
@@ -68619,7 +68619,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "Eb+(6/9, #11)",
+        "chord_symbol": "Eb+(6/9, 11, #11)",
         "bass_note": 3,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -68799,7 +68799,7 @@
           "b7",
           "addmaj7"
         ],
-        "chord_symbol": "C+7(addmaj7)",
+        "chord_symbol": "C+11(addmaj7)",
         "bass_note": 0,
         "superset_collections": []
       },
@@ -69855,7 +69855,7 @@
           "#5",
           "13"
         ],
-        "chord_symbol": "Db+maj7(#11, 13)",
+        "chord_symbol": "Db+maj7(11, #11, 13)",
         "bass_note": 1,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -70083,7 +70083,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "Db+7(#11, addmaj7)",
+        "chord_symbol": "Db+11(#11, addmaj7)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -71165,7 +71165,7 @@
           "13",
           "b7"
         ],
-        "chord_symbol": "Db+7(13, addmaj7)",
+        "chord_symbol": "Db+11(13, addmaj7)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -71800,7 +71800,7 @@
           "#5",
           "13"
         ],
-        "chord_symbol": "D+7(#11, 13)",
+        "chord_symbol": "D+11(#11, 13)",
         "bass_note": 2,
         "superset_collections": []
       },
