@@ -174,15 +174,17 @@ function getChordMidiSequence(bassName, chordSymbol) {
   const isSuspendedDiminished = suffix.startsWith('susdiminished');
   const isDiminished = !isSuspendedDiminished && (suffix.startsWith('°') || suffix.startsWith('dim'));
   const isMinor = !isDiminished && suffix.startsWith('m') && !suffix.startsWith('maj');
+  const isHalfDiminished = isMinor && extensions.includes('b5');
   const isAugmented = suffix.startsWith('+');
   const isSuspended = suffix.startsWith('sus');
 
   let intervals = isSuspendedDiminished ? [0, 5, 6]
     : isDiminished ? [0, 3, 6]
-      : isMinor ? [0, 3, 7]
-        : isAugmented ? [0, 4, 8]
-          : isSuspended ? [0, 5, 7]
-            : [0, 4, 7];
+      : isHalfDiminished ? [0, 3, 6]
+        : isMinor ? [0, 3, 7]
+          : isAugmented ? [0, 4, 8]
+            : isSuspended ? [0, 5, 7]
+              : [0, 4, 7];
 
   if (suffix.includes('maj7')) intervals.push(11);
   else if (isDiminished && /^(?:°7|dim7)/.test(suffix)) intervals.push(9);

@@ -25,7 +25,7 @@ for i, entry in enumerate(data):
         if 'b5' in tones and '4' in tones and 'sus' in sym and 'dim' not in sym:
             ERRORS.append((i, pcs, bass, tones, sym, 'sus chord missing dim'))
 
-        if 'b5' in tones and 'sus' not in sym and 'dim' not in sym:
+        if 'b5' in tones and not any(marker in sym for marker in ('b5', 'sus', 'dim', '°')):
             ERRORS.append((i, pcs, bass, tones, sym, 'b5 present without sus/dim indicator'))
 
 

@@ -139,7 +139,7 @@ def name_interval(interval, has_major_3rd, has_minor_3rd, has_fourth, has_perfec
     elif interval == 5:
         return '4'
     elif interval == 6:
-        if has_perfect_5th or has_major_3rd or has_augmented_fifth:
+        if has_perfect_5th or has_major_3rd or (has_augmented_fifth and not has_minor_3rd):
             return '#11'
         return 'b5'
     elif interval == 7:
@@ -192,7 +192,10 @@ def build_chord_symbol(bass_name, tone_names, seventh_type, has_major_3rd, has_m
     is_augmented_eleventh = is_augmented and '11' in tone_names and not has_3rd and not has_b3
 
     if is_dim:
-        if seventh_type == 'b7':
+        if is_half_dim:
+            symbol += 'm7'
+            seventh_type = None
+        elif seventh_type == 'b7':
             symbol += '°7'
             seventh_type = None
         elif seventh_type == 'maj7' or has_addmaj7:
@@ -233,6 +236,10 @@ def build_chord_symbol(bass_name, tone_names, seventh_type, has_major_3rd, has_m
             symbol += '7'
 
     extensions = []
+    if is_half_dim:
+        extensions.append('b5')
+    elif has_b5 and not is_dim and not has_3rd and not suspended:
+        extensions.append('b5')
     if 'b9' in tone_names:
         extensions.append('b9')
     if '9' in tone_names and 'b9' not in tone_names:
