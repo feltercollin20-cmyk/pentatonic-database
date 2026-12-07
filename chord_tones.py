@@ -227,13 +227,7 @@ def build_chord_symbol(bass_name, tone_names, seventh_type, has_major_3rd, has_m
     elif seventh_type == 'maj7':
         symbol += 'maj7'
     elif seventh_type == 'b7':
-        if not has_3rd and not has_b3:
-            if suspended:
-                symbol += '7'
-            else:
-                symbol = bass_name + '7'
-        else:
-            symbol += '7'
+        symbol += '7'
 
     extensions = []
     if is_half_dim:

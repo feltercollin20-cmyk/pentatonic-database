@@ -32,6 +32,17 @@ class ChordSymbolTests(unittest.TestCase):
         self.assertIn('b5', voicing['chord_tones'])
         self.assertIn('b5', voicing['chord_symbol'])
 
+    def test_set_1_over_e_preserves_augmented_quality_with_dominant_seventh(self):
+        voicing = get_chord_tones([0, 1, 2, 3, 4], 4)
+
+        self.assertIn('#5', voicing['chord_tones'])
+        self.assertTrue(voicing['chord_symbol'].startswith('E+7'))
+
+    def test_no_third_dominant_symbol_preserves_flat_fifth_quality(self):
+        voicing = get_chord_tones([0, 2, 6, 10], 0)
+
+        self.assertEqual(voicing['chord_symbol'], 'C7(b5, 9)')
+
 
 if __name__ == '__main__':
     unittest.main()
