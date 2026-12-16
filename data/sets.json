@@ -1130,13 +1130,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "13",
           "b7",
           "addmaj7",
           "4"
         ],
-        "chord_symbol": "Esus7(#5, 13, addmaj7)",
+        "chord_symbol": "Esus7(13, b13, addmaj7)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -2580,13 +2580,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "13",
           "b7",
           "1",
           "4"
         ],
-        "chord_symbol": "Esus7(#5, 13)",
+        "chord_symbol": "Esus7(13, b13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -3567,9 +3567,9 @@
           "b9",
           "9",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Csus(#5, b9)",
+        "chord_symbol": "Csus(b9, b13)",
         "bass_note": 0,
         "superset_collections": []
       },
@@ -3826,13 +3826,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "13",
           "b7",
           "b9",
           "4"
         ],
-        "chord_symbol": "Esus7(#5, b9, 13)",
+        "chord_symbol": "Esus7(b9, 13, b13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -4827,9 +4827,9 @@
           "1",
           "b9",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Dbsusmaj7(#5, b9)",
+        "chord_symbol": "Dbsusmaj7(b9, b13)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -4865,13 +4865,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "13",
           "b7",
           "9",
           "4"
         ],
-        "chord_symbol": "Esus7(#5, 9, 13)",
+        "chord_symbol": "Esus7(9, 13, b13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -5876,9 +5876,9 @@
           "addmaj7",
           "1",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Dsus7(#5, addmaj7)",
+        "chord_symbol": "Dsus7(b13, addmaj7)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -6722,9 +6722,9 @@
           "b7",
           "addmaj7",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Ebsus7(#5, 13, addmaj7)",
+        "chord_symbol": "Ebsus7(13, b13, addmaj7)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -6939,13 +6939,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "13",
           "b7",
           "4",
           "#11"
         ],
-        "chord_symbol": "Esus7(#5, #11, 13)",
+        "chord_symbol": "Esus7(#11, 13, b13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -7605,11 +7605,11 @@
         "chord_tones": [
           "4",
           "#11",
-          "#5",
+          "b13",
           "13",
           "b7"
         ],
-        "chord_symbol": "Gsus7(#5, #11, 13)",
+        "chord_symbol": "Gsus7(#11, 13, b13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -7824,11 +7824,11 @@
         "chord_tones": [
           "4",
           "#11",
-          "#5",
+          "b13",
           "13",
           "maj7"
         ],
-        "chord_symbol": "Gsusmaj7(#5, #11, 13)",
+        "chord_symbol": "Gsusmaj7(#11, 13, b13)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -8053,11 +8053,11 @@
         "chord_tones": [
           "4",
           "#11",
-          "#5",
+          "b13",
           "6",
           "1"
         ],
-        "chord_symbol": "Gsus(#5, #11, 6)",
+        "chord_symbol": "Gsus(#11, b13, 6)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -8273,11 +8273,11 @@
         "chord_tones": [
           "4",
           "#11",
-          "#5",
+          "b13",
           "6",
           "b9"
         ],
-        "chord_symbol": "Gsus(#5, b9, #11, 6)",
+        "chord_symbol": "Gsus(b9, #11, b13, 6)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -8446,13 +8446,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "13",
           "maj7",
           "1",
           "4"
         ],
-        "chord_symbol": "Esusmaj7(#5, 13)",
+        "chord_symbol": "Esusmaj7(13, b13)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -8494,11 +8494,11 @@
         "chord_tones": [
           "4",
           "#11",
-          "#5",
+          "b13",
           "6",
           "9"
         ],
-        "chord_symbol": "Gsus(6/9, #5, #11)",
+        "chord_symbol": "Gsus(6/9, #11, b13)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -9158,11 +9158,11 @@
         "chord_tones": [
           "4",
           "#11",
-          "#5",
+          "b13",
           "b7",
           "addmaj7"
         ],
-        "chord_symbol": "Gsus7(#5, #11, addmaj7)",
+        "chord_symbol": "Gsus7(#11, b13, addmaj7)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -9389,11 +9389,11 @@
         "chord_tones": [
           "4",
           "#11",
-          "#5",
+          "b13",
           "b7",
           "1"
         ],
-        "chord_symbol": "Gsus7(#5, #11)",
+        "chord_symbol": "Gsus7(#11, b13)",
         "bass_note": 7,
         "superset_collections": [
           "Locrian"
@@ -9625,11 +9625,11 @@
         "chord_tones": [
           "4",
           "#11",
-          "#5",
+          "b13",
           "b7",
           "b9"
         ],
-        "chord_symbol": "Gsus7(#5, b9, #11)",
+        "chord_symbol": "Gsus7(b9, #11, b13)",
         "bass_note": 7,
         "superset_collections": [
           "Locrian"
@@ -9809,13 +9809,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "13",
           "maj7",
           "b9",
           "4"
         ],
-        "chord_symbol": "Esusmaj7(#5, b9, 13)",
+        "chord_symbol": "Esusmaj7(b9, 13, b13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -9853,11 +9853,11 @@
         "chord_tones": [
           "4",
           "#11",
-          "#5",
+          "b13",
           "b7",
           "9"
         ],
-        "chord_symbol": "Gsus7(#5, 9, #11)",
+        "chord_symbol": "Gsus7(9, #11, b13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -10522,11 +10522,11 @@
         "chord_tones": [
           "4",
           "#11",
-          "#5",
+          "b13",
           "maj7",
           "1"
         ],
-        "chord_symbol": "Gsusmaj7(#5, #11)",
+        "chord_symbol": "Gsusmaj7(#11, b13)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -10750,11 +10750,11 @@
         "chord_tones": [
           "4",
           "#11",
-          "#5",
+          "b13",
           "maj7",
           "b9"
         ],
-        "chord_symbol": "Gsusmaj7(#5, b9, #11)",
+        "chord_symbol": "Gsusmaj7(b9, #11, b13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -10894,9 +10894,9 @@
           "1",
           "9",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Dbsusmaj7(#5, 9)",
+        "chord_symbol": "Dbsusmaj7(9, b13)",
         "bass_note": 1,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -10936,13 +10936,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "13",
           "maj7",
           "9",
           "4"
         ],
-        "chord_symbol": "Esusmaj7(#5, 9, 13)",
+        "chord_symbol": "Esusmaj7(9, 13, b13)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -10984,11 +10984,11 @@
         "chord_tones": [
           "4",
           "#11",
-          "#5",
+          "b13",
           "maj7",
           "9"
         ],
-        "chord_symbol": "Gsusmaj7(#5, 9, #11)",
+        "chord_symbol": "Gsusmaj7(9, #11, b13)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -11664,11 +11664,11 @@
         "chord_tones": [
           "4",
           "#11",
-          "#5",
+          "b13",
           "1",
           "b9"
         ],
-        "chord_symbol": "Gsus(#5, b9, #11)",
+        "chord_symbol": "Gsus(b9, #11, b13)",
         "bass_note": 7,
         "superset_collections": [
           "Locrian"
@@ -11898,11 +11898,11 @@
         "chord_tones": [
           "4",
           "#11",
-          "#5",
+          "b13",
           "1",
           "9"
         ],
-        "chord_symbol": "Gsus(#5, 9, #11)",
+        "chord_symbol": "Gsus(9, #11, b13)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -12055,9 +12055,9 @@
           "addmaj7",
           "b9",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Dsus7(#5, b9, addmaj7)",
+        "chord_symbol": "Dsus7(b9, b13, addmaj7)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -12569,11 +12569,11 @@
         "chord_tones": [
           "4",
           "#11",
-          "#5",
+          "b13",
           "b9",
           "9"
         ],
-        "chord_symbol": "Gsus(#5, b9, #11)",
+        "chord_symbol": "Gsus(b9, #11, b13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -12968,9 +12968,9 @@
           "b7",
           "1",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Ebsus7(#5, 13)",
+        "chord_symbol": "Ebsus7(13, b13)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -13193,13 +13193,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "13",
           "maj7",
           "4",
           "#11"
         ],
-        "chord_symbol": "Esusmaj7(#5, #11, 13)",
+        "chord_symbol": "Esusmaj7(#11, 13, b13)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -14139,9 +14139,9 @@
           "9",
           "4",
           "#11",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Bsus(#5, b9, #11)",
+        "chord_symbol": "Bsus(b9, #11, b13)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -14455,13 +14455,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "6",
           "1",
           "b9",
           "4"
         ],
-        "chord_symbol": "Esus(#5, b9, 6)",
+        "chord_symbol": "Esus(b9, b13, 6)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -15527,13 +15527,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "6",
           "1",
           "9",
           "4"
         ],
-        "chord_symbol": "Esus(6/9, #5)",
+        "chord_symbol": "Esus(6/9, b13)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -16292,10 +16292,10 @@
           "b9",
           "9",
           "4",
-          "#5",
+          "b13",
           "6"
         ],
-        "chord_symbol": "Bsus(#5, b9, 6)",
+        "chord_symbol": "Bsus(b9, b13, 6)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -16520,10 +16520,10 @@
           "b9",
           "9",
           "4",
-          "#5",
+          "b13",
           "b7"
         ],
-        "chord_symbol": "Bsus7(#5, b9)",
+        "chord_symbol": "Bsus7(b9, b13)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -16612,9 +16612,9 @@
           "addmaj7",
           "9",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Dsus7(#5, 9, addmaj7)",
+        "chord_symbol": "Dsus7(9, b13, addmaj7)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -16750,10 +16750,10 @@
           "b9",
           "9",
           "4",
-          "#5",
+          "b13",
           "maj7"
         ],
-        "chord_symbol": "Bsusmaj7(#5, b9)",
+        "chord_symbol": "Bsusmaj7(b9, b13)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -16961,10 +16961,10 @@
           "b9",
           "9",
           "4",
-          "#5",
+          "b13",
           "1"
         ],
-        "chord_symbol": "Bsus(#5, b9)",
+        "chord_symbol": "Bsus(b9, b13)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -17481,9 +17481,9 @@
           "b7",
           "b9",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Ebsus7(#5, b9, 13)",
+        "chord_symbol": "Ebsus7(b9, 13, b13)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -17706,13 +17706,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "6",
           "1",
           "4",
           "#11"
         ],
-        "chord_symbol": "Esus(#5, #11, 6)",
+        "chord_symbol": "Esus(#11, b13, 6)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -18500,9 +18500,9 @@
           "b9",
           "4",
           "#11",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Csus(#5, b9, #11)",
+        "chord_symbol": "Csus(b9, #11, b13)",
         "bass_note": 0,
         "superset_collections": [
           "Locrian"
@@ -18784,13 +18784,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "6",
           "b9",
           "9",
           "4"
         ],
-        "chord_symbol": "Esus(#5, b9, 6)",
+        "chord_symbol": "Esus(b9, b13, 6)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -20271,10 +20271,10 @@
           "1",
           "b9",
           "4",
-          "#5",
+          "b13",
           "6"
         ],
-        "chord_symbol": "Csus(#5, b9, 6)",
+        "chord_symbol": "Csus(b9, b13, 6)",
         "bass_note": 0,
         "superset_collections": []
       },
@@ -20482,10 +20482,10 @@
           "1",
           "b9",
           "4",
-          "#5",
+          "b13",
           "b7"
         ],
-        "chord_symbol": "Csus7(#5, b9)",
+        "chord_symbol": "Csus7(b9, b13)",
         "bass_note": 0,
         "superset_collections": [
           "Phrygian",
@@ -20719,10 +20719,10 @@
           "1",
           "b9",
           "4",
-          "#5",
+          "b13",
           "maj7"
         ],
-        "chord_symbol": "Csusmaj7(#5, b9)",
+        "chord_symbol": "Csusmaj7(b9, b13)",
         "bass_note": 0,
         "superset_collections": []
       },
@@ -20762,9 +20762,9 @@
           "b7",
           "9",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Ebsus7(#5, 9, 13)",
+        "chord_symbol": "Ebsus7(9, 13, b13)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -20982,13 +20982,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "6",
           "b9",
           "4",
           "#11"
         ],
-        "chord_symbol": "Esus(#5, b9, #11, 6)",
+        "chord_symbol": "Esus(b9, #11, b13, 6)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -21778,9 +21778,9 @@
           "1",
           "4",
           "#11",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Dbsusmaj7(#5, #11)",
+        "chord_symbol": "Dbsusmaj7(#11, b13)",
         "bass_note": 1,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -23088,10 +23088,10 @@
           "maj7",
           "1",
           "4",
-          "#5",
+          "b13",
           "13"
         ],
-        "chord_symbol": "Dbsusmaj7(#5, 13)",
+        "chord_symbol": "Dbsusmaj7(13, b13)",
         "bass_note": 1,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -23131,13 +23131,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "6",
           "9",
           "4",
           "#11"
         ],
-        "chord_symbol": "Esus(6/9, #5, #11)",
+        "chord_symbol": "Esus(6/9, #11, b13)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -23312,10 +23312,10 @@
           "addmaj7",
           "1",
           "4",
-          "#5",
+          "b13",
           "b7"
         ],
-        "chord_symbol": "Dbsus7(#5, addmaj7)",
+        "chord_symbol": "Dbsus7(b13, addmaj7)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -23956,9 +23956,9 @@
           "addmaj7",
           "4",
           "#11",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Dsus7(#5, #11, addmaj7)",
+        "chord_symbol": "Dsus7(#11, b13, addmaj7)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -24828,10 +24828,10 @@
           "b7",
           "addmaj7",
           "4",
-          "#5",
+          "b13",
           "13"
         ],
-        "chord_symbol": "Dsus7(#5, 13, addmaj7)",
+        "chord_symbol": "Dsus7(13, b13, addmaj7)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -25257,9 +25257,9 @@
           "b7",
           "4",
           "#11",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Ebsus7(#5, #11, 13)",
+        "chord_symbol": "Ebsus7(#11, 13, b13)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -26723,13 +26723,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "b7",
           "addmaj7",
           "1",
           "4"
         ],
-        "chord_symbol": "Esus7(#5, addmaj7)",
+        "chord_symbol": "Esus7(b13, addmaj7)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -27168,12 +27168,12 @@
         "inversion": "TT",
         "chord_tones": [
           "#11",
-          "#5",
+          "b13",
           "13",
           "b7",
           "4"
         ],
-        "chord_symbol": "Gbsus7(#5, #11, 13)",
+        "chord_symbol": "Gbsus7(#11, 13, b13)",
         "bass_note": 6,
         "superset_collections": []
       },
@@ -28072,13 +28072,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "b7",
           "addmaj7",
           "b9",
           "4"
         ],
-        "chord_symbol": "Esus7(#5, b9, addmaj7)",
+        "chord_symbol": "Esus7(b9, b13, addmaj7)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -28589,12 +28589,12 @@
         "inversion": "TT",
         "chord_tones": [
           "#11",
-          "#5",
+          "b13",
           "13",
           "maj7",
           "4"
         ],
-        "chord_symbol": "Gbsusmaj7(#5, #11, 13)",
+        "chord_symbol": "Gbsusmaj7(#11, 13, b13)",
         "bass_note": 6,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -29184,9 +29184,9 @@
           "b9",
           "9",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Dbsusmaj7(#5, b9)",
+        "chord_symbol": "Dbsusmaj7(b9, b13)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -29227,13 +29227,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "b7",
           "addmaj7",
           "9",
           "4"
         ],
-        "chord_symbol": "Esus7(#5, 9, addmaj7)",
+        "chord_symbol": "Esus7(9, b13, addmaj7)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -29705,12 +29705,12 @@
         "inversion": "TT",
         "chord_tones": [
           "#11",
-          "#5",
+          "b13",
           "6",
           "1",
           "4"
         ],
-        "chord_symbol": "Gbsus(#5, #11, 6)",
+        "chord_symbol": "Gbsus(#11, b13, 6)",
         "bass_note": 6,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -30346,9 +30346,9 @@
           "1",
           "b9",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Dsus7(#5, b9)",
+        "chord_symbol": "Dsus7(b9, b13)",
         "bass_note": 2,
         "superset_collections": [
           "Phrygian",
@@ -30636,12 +30636,12 @@
         "inversion": "TT",
         "chord_tones": [
           "#11",
-          "#5",
+          "b13",
           "6",
           "b9",
           "4"
         ],
-        "chord_symbol": "Gbsus(#5, b9, #11, 6)",
+        "chord_symbol": "Gbsus(b9, #11, b13, 6)",
         "bass_note": 6,
         "superset_collections": []
       },
@@ -31271,9 +31271,9 @@
           "maj7",
           "1",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Ebsusmaj7(#5, 13)",
+        "chord_symbol": "Ebsusmaj7(13, b13)",
         "bass_note": 3,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -31314,12 +31314,12 @@
         "inversion": "TT",
         "chord_tones": [
           "#11",
-          "#5",
+          "b13",
           "6",
           "9",
           "4"
         ],
-        "chord_symbol": "Gbsus(6/9, #5, #11)",
+        "chord_symbol": "Gbsus(6/9, #11, b13)",
         "bass_note": 6,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -31509,13 +31509,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "b7",
           "addmaj7",
           "4",
           "#11"
         ],
-        "chord_symbol": "Esus7(#5, #11, addmaj7)",
+        "chord_symbol": "Esus7(#11, b13, addmaj7)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -32845,13 +32845,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "b7",
           "1",
           "b9",
           "4"
         ],
-        "chord_symbol": "Esus7(#5, b9)",
+        "chord_symbol": "Esus7(b9, b13)",
         "bass_note": 4,
         "superset_collections": [
           "Phrygian",
@@ -33345,12 +33345,12 @@
         "inversion": "TT",
         "chord_tones": [
           "#11",
-          "#5",
+          "b13",
           "b7",
           "addmaj7",
           "4"
         ],
-        "chord_symbol": "Gbsus7(#5, #11, addmaj7)",
+        "chord_symbol": "Gbsus7(#11, b13, addmaj7)",
         "bass_note": 6,
         "superset_collections": []
       },
@@ -34003,13 +34003,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "b7",
           "1",
           "9",
           "4"
         ],
-        "chord_symbol": "Esus7(#5, 9)",
+        "chord_symbol": "Esus7(9, b13)",
         "bass_note": 4,
         "superset_collections": [
           "Aeolian"
@@ -34491,12 +34491,12 @@
         "inversion": "TT",
         "chord_tones": [
           "#11",
-          "#5",
+          "b13",
           "b7",
           "1",
           "4"
         ],
-        "chord_symbol": "Gbsus7(#5, #11)",
+        "chord_symbol": "Gbsus7(#11, b13)",
         "bass_note": 6,
         "superset_collections": [
           "Locrian"
@@ -35132,9 +35132,9 @@
           "1",
           "9",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Dsus7(#5, 9)",
+        "chord_symbol": "Dsus7(9, b13)",
         "bass_note": 2,
         "superset_collections": [
           "Aeolian"
@@ -35427,12 +35427,12 @@
         "inversion": "TT",
         "chord_tones": [
           "#11",
-          "#5",
+          "b13",
           "b7",
           "b9",
           "4"
         ],
-        "chord_symbol": "Gbsus7(#5, b9, #11)",
+        "chord_symbol": "Gbsus7(b9, #11, b13)",
         "bass_note": 6,
         "superset_collections": [
           "Locrian"
@@ -36054,9 +36054,9 @@
           "maj7",
           "b9",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Ebsusmaj7(#5, b9, 13)",
+        "chord_symbol": "Ebsusmaj7(b9, 13, b13)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -36093,12 +36093,12 @@
         "inversion": "TT",
         "chord_tones": [
           "#11",
-          "#5",
+          "b13",
           "b7",
           "9",
           "4"
         ],
-        "chord_symbol": "Gbsus7(#5, 9, #11)",
+        "chord_symbol": "Gbsus7(9, #11, b13)",
         "bass_note": 6,
         "superset_collections": []
       },
@@ -36280,13 +36280,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "b7",
           "1",
           "4",
           "#11"
         ],
-        "chord_symbol": "Esus7(#5, #11)",
+        "chord_symbol": "Esus7(#11, b13)",
         "bass_note": 4,
         "superset_collections": [
           "Locrian"
@@ -37109,9 +37109,9 @@
           "9",
           "4",
           "#11",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Csus(#5, 9, #11)",
+        "chord_symbol": "Csus(9, #11, b13)",
         "bass_note": 0,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -37397,13 +37397,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "b7",
           "b9",
           "9",
           "4"
         ],
-        "chord_symbol": "Esus7(#5, b9)",
+        "chord_symbol": "Esus7(b9, b13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -37871,12 +37871,12 @@
         "inversion": "TT",
         "chord_tones": [
           "#11",
-          "#5",
+          "b13",
           "maj7",
           "1",
           "4"
         ],
-        "chord_symbol": "Gbsusmaj7(#5, #11)",
+        "chord_symbol": "Gbsusmaj7(#11, b13)",
         "bass_note": 6,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -38846,12 +38846,12 @@
         "inversion": "TT",
         "chord_tones": [
           "#11",
-          "#5",
+          "b13",
           "maj7",
           "b9",
           "4"
         ],
-        "chord_symbol": "Gbsusmaj7(#5, b9, #11)",
+        "chord_symbol": "Gbsusmaj7(b9, #11, b13)",
         "bass_note": 6,
         "superset_collections": []
       },
@@ -38990,10 +38990,10 @@
           "1",
           "9",
           "4",
-          "#5",
+          "b13",
           "6"
         ],
-        "chord_symbol": "Csus(6/9, #5)",
+        "chord_symbol": "Csus(6/9, b13)",
         "bass_note": 0,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -39220,10 +39220,10 @@
           "1",
           "9",
           "4",
-          "#5",
+          "b13",
           "b7"
         ],
-        "chord_symbol": "Csus7(#5, 9)",
+        "chord_symbol": "Csus7(9, b13)",
         "bass_note": 0,
         "superset_collections": [
           "Aeolian"
@@ -39454,10 +39454,10 @@
           "1",
           "9",
           "4",
-          "#5",
+          "b13",
           "maj7"
         ],
-        "chord_symbol": "Csusmaj7(#5, 9)",
+        "chord_symbol": "Csusmaj7(9, b13)",
         "bass_note": 0,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -39501,9 +39501,9 @@
           "maj7",
           "9",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Ebsusmaj7(#5, 9, 13)",
+        "chord_symbol": "Ebsusmaj7(9, 13, b13)",
         "bass_note": 3,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -39544,12 +39544,12 @@
         "inversion": "TT",
         "chord_tones": [
           "#11",
-          "#5",
+          "b13",
           "maj7",
           "9",
           "4"
         ],
-        "chord_symbol": "Gbsusmaj7(#5, 9, #11)",
+        "chord_symbol": "Gbsusmaj7(9, #11, b13)",
         "bass_note": 6,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -39743,13 +39743,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "b7",
           "b9",
           "4",
           "#11"
         ],
-        "chord_symbol": "Esus7(#5, b9, #11)",
+        "chord_symbol": "Esus7(b9, #11, b13)",
         "bass_note": 4,
         "superset_collections": [
           "Locrian"
@@ -40598,9 +40598,9 @@
           "b9",
           "4",
           "#11",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Dbsusmaj7(#5, b9, #11)",
+        "chord_symbol": "Dbsusmaj7(b9, #11, b13)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -41117,12 +41117,12 @@
         "inversion": "TT",
         "chord_tones": [
           "#11",
-          "#5",
+          "b13",
           "1",
           "b9",
           "4"
         ],
-        "chord_symbol": "Gbsus(#5, b9, #11)",
+        "chord_symbol": "Gbsus(b9, #11, b13)",
         "bass_note": 6,
         "superset_collections": [
           "Locrian"
@@ -41804,12 +41804,12 @@
         "inversion": "TT",
         "chord_tones": [
           "#11",
-          "#5",
+          "b13",
           "1",
           "9",
           "4"
         ],
-        "chord_symbol": "Gbsus(#5, 9, #11)",
+        "chord_symbol": "Gbsus(9, #11, b13)",
         "bass_note": 6,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -41955,10 +41955,10 @@
           "maj7",
           "b9",
           "4",
-          "#5",
+          "b13",
           "13"
         ],
-        "chord_symbol": "Dbsusmaj7(#5, b9, 13)",
+        "chord_symbol": "Dbsusmaj7(b9, 13, b13)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -41994,13 +41994,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "b7",
           "9",
           "4",
           "#11"
         ],
-        "chord_symbol": "Esus7(#5, 9, #11)",
+        "chord_symbol": "Esus7(9, #11, b13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -42174,10 +42174,10 @@
           "addmaj7",
           "b9",
           "4",
-          "#5",
+          "b13",
           "b7"
         ],
-        "chord_symbol": "Dbsus7(#5, b9, addmaj7)",
+        "chord_symbol": "Dbsus7(b9, b13, addmaj7)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -42851,9 +42851,9 @@
           "1",
           "4",
           "#11",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Dsus7(#5, #11)",
+        "chord_symbol": "Dsus7(#11, b13)",
         "bass_note": 2,
         "superset_collections": [
           "Locrian"
@@ -43133,12 +43133,12 @@
         "inversion": "TT",
         "chord_tones": [
           "#11",
-          "#5",
+          "b13",
           "b9",
           "9",
           "4"
         ],
-        "chord_symbol": "Gbsus(#5, b9, #11)",
+        "chord_symbol": "Gbsus(b9, #11, b13)",
         "bass_note": 6,
         "superset_collections": []
       },
@@ -43771,10 +43771,10 @@
           "b7",
           "1",
           "4",
-          "#5",
+          "b13",
           "13"
         ],
-        "chord_symbol": "Dsus7(#5, 13)",
+        "chord_symbol": "Dsus7(13, b13)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -44206,9 +44206,9 @@
           "maj7",
           "4",
           "#11",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Ebsusmaj7(#5, #11, 13)",
+        "chord_symbol": "Ebsusmaj7(#11, 13, b13)",
         "bass_note": 3,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -44896,12 +44896,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "13",
           "b7",
           "addmaj7"
         ],
-        "chord_symbol": "Gsus7(#5, 13, addmaj7)",
+        "chord_symbol": "Gsus7(13, b13, addmaj7)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -45103,12 +45103,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "13",
           "b7",
           "1"
         ],
-        "chord_symbol": "Gsus7(#5, 13)",
+        "chord_symbol": "Gsus7(13, b13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -45310,12 +45310,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "13",
           "b7",
           "b9"
         ],
-        "chord_symbol": "Gsus7(#5, b9, 13)",
+        "chord_symbol": "Gsus7(b9, 13, b13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -45474,13 +45474,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "maj7",
           "1",
           "b9",
           "4"
         ],
-        "chord_symbol": "Esusmaj7(#5, b9)",
+        "chord_symbol": "Esusmaj7(b9, b13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -45517,12 +45517,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "13",
           "b7",
           "9"
         ],
-        "chord_symbol": "Gsus7(#5, 9, 13)",
+        "chord_symbol": "Gsus7(9, 13, b13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -46149,12 +46149,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "13",
           "maj7",
           "1"
         ],
-        "chord_symbol": "Gsusmaj7(#5, 13)",
+        "chord_symbol": "Gsusmaj7(13, b13)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -46197,10 +46197,10 @@
           "9",
           "4",
           "#11",
-          "#5",
+          "b13",
           "6"
         ],
-        "chord_symbol": "Bbsus(6/9, #5, #11)",
+        "chord_symbol": "Bbsus(6/9, #11, b13)",
         "bass_note": 10,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -46369,12 +46369,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "13",
           "maj7",
           "b9"
         ],
-        "chord_symbol": "Gsusmaj7(#5, b9, 13)",
+        "chord_symbol": "Gsusmaj7(b9, 13, b13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -46413,10 +46413,10 @@
           "9",
           "4",
           "#11",
-          "#5",
+          "b13",
           "b7"
         ],
-        "chord_symbol": "Bbsus7(#5, 9, #11)",
+        "chord_symbol": "Bbsus7(9, #11, b13)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -46544,13 +46544,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "maj7",
           "1",
           "9",
           "4"
         ],
-        "chord_symbol": "Esusmaj7(#5, 9)",
+        "chord_symbol": "Esusmaj7(9, b13)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -46591,12 +46591,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "13",
           "maj7",
           "9"
         ],
-        "chord_symbol": "Gsusmaj7(#5, 9, 13)",
+        "chord_symbol": "Gsusmaj7(9, 13, b13)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -46639,10 +46639,10 @@
           "9",
           "4",
           "#11",
-          "#5",
+          "b13",
           "maj7"
         ],
-        "chord_symbol": "Bbsusmaj7(#5, 9, #11)",
+        "chord_symbol": "Bbsusmaj7(9, #11, b13)",
         "bass_note": 10,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -46868,10 +46868,10 @@
           "9",
           "4",
           "#11",
-          "#5",
+          "b13",
           "1"
         ],
-        "chord_symbol": "Bbsus(#5, 9, #11)",
+        "chord_symbol": "Bbsus(9, #11, b13)",
         "bass_note": 10,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -47083,10 +47083,10 @@
           "9",
           "4",
           "#11",
-          "#5",
+          "b13",
           "b9"
         ],
-        "chord_symbol": "Bbsus(#5, b9, #11)",
+        "chord_symbol": "Bbsus(b9, #11, b13)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -47250,12 +47250,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "6",
           "1",
           "b9"
         ],
-        "chord_symbol": "Gsus(#5, b9, 6)",
+        "chord_symbol": "Gsus(b9, b13, 6)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -47471,12 +47471,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "6",
           "1",
           "9"
         ],
-        "chord_symbol": "Gsus(6/9, #5)",
+        "chord_symbol": "Gsus(6/9, b13)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -47627,9 +47627,9 @@
           "b9",
           "9",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Dsus7(#5, b9)",
+        "chord_symbol": "Dsus7(b9, b13)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -48127,12 +48127,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "6",
           "b9",
           "9"
         ],
-        "chord_symbol": "Gsus(#5, b9, 6)",
+        "chord_symbol": "Gsus(b9, b13, 6)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -48499,9 +48499,9 @@
           "1",
           "b9",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Ebsus(#5, b9, 6)",
+        "chord_symbol": "Ebsus(b9, b13, 6)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -48725,13 +48725,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "maj7",
           "1",
           "4",
           "#11"
         ],
-        "chord_symbol": "Esusmaj7(#5, #11)",
+        "chord_symbol": "Esusmaj7(#11, b13)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -49408,12 +49408,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "b7",
           "addmaj7",
           "1"
         ],
-        "chord_symbol": "Gsus7(#5, addmaj7)",
+        "chord_symbol": "Gsus7(b13, addmaj7)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -49635,12 +49635,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "b7",
           "addmaj7",
           "b9"
         ],
-        "chord_symbol": "Gsus7(#5, b9, addmaj7)",
+        "chord_symbol": "Gsus7(b9, b13, addmaj7)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -49828,13 +49828,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "maj7",
           "b9",
           "9",
           "4"
         ],
-        "chord_symbol": "Esusmaj7(#5, b9)",
+        "chord_symbol": "Esusmaj7(b9, b13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -49876,12 +49876,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "b7",
           "addmaj7",
           "9"
         ],
-        "chord_symbol": "Gsus7(#5, 9, addmaj7)",
+        "chord_symbol": "Gsus7(9, b13, addmaj7)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -50577,12 +50577,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "b7",
           "1",
           "b9"
         ],
-        "chord_symbol": "Gsus7(#5, b9)",
+        "chord_symbol": "Gsus7(b9, b13)",
         "bass_note": 7,
         "superset_collections": [
           "Phrygian",
@@ -50814,12 +50814,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "b7",
           "1",
           "9"
         ],
-        "chord_symbol": "Gsus7(#5, 9)",
+        "chord_symbol": "Gsus7(9, b13)",
         "bass_note": 7,
         "superset_collections": [
           "Aeolian"
@@ -51511,12 +51511,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "b7",
           "b9",
           "9"
         ],
-        "chord_symbol": "Gsus7(#5, b9)",
+        "chord_symbol": "Gsus7(b9, b13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -51933,9 +51933,9 @@
           "1",
           "9",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Ebsus(6/9, #5)",
+        "chord_symbol": "Ebsus(6/9, b13)",
         "bass_note": 3,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -52175,13 +52175,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "maj7",
           "b9",
           "4",
           "#11"
         ],
-        "chord_symbol": "Esusmaj7(#5, b9, #11)",
+        "chord_symbol": "Esusmaj7(b9, #11, b13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -52885,12 +52885,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "maj7",
           "1",
           "b9"
         ],
-        "chord_symbol": "Gsusmaj7(#5, b9)",
+        "chord_symbol": "Gsusmaj7(b9, b13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -52928,11 +52928,11 @@
         "chord_tones": [
           "9",
           "4",
-          "#5",
+          "b13",
           "13",
           "b7"
         ],
-        "chord_symbol": "Bbsus7(#5, 9, 13)",
+        "chord_symbol": "Bbsus7(9, 13, b13)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -53014,9 +53014,9 @@
           "9",
           "4",
           "#11",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Dbsusmaj7(#5, 9, #11)",
+        "chord_symbol": "Dbsusmaj7(9, #11, b13)",
         "bass_note": 1,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -53104,12 +53104,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "maj7",
           "1",
           "9"
         ],
-        "chord_symbol": "Gsusmaj7(#5, 9)",
+        "chord_symbol": "Gsusmaj7(9, b13)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -53151,11 +53151,11 @@
         "chord_tones": [
           "9",
           "4",
-          "#5",
+          "b13",
           "13",
           "maj7"
         ],
-        "chord_symbol": "Bbsusmaj7(#5, 9, 13)",
+        "chord_symbol": "Bbsusmaj7(9, 13, b13)",
         "bass_note": 10,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -53380,11 +53380,11 @@
         "chord_tones": [
           "9",
           "4",
-          "#5",
+          "b13",
           "6",
           "1"
         ],
-        "chord_symbol": "Bbsus(6/9, #5)",
+        "chord_symbol": "Bbsus(6/9, b13)",
         "bass_note": 10,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -53595,11 +53595,11 @@
         "chord_tones": [
           "9",
           "4",
-          "#5",
+          "b13",
           "6",
           "b9"
         ],
-        "chord_symbol": "Bbsus(#5, b9, 6)",
+        "chord_symbol": "Bbsus(b9, b13, 6)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -53773,12 +53773,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "maj7",
           "b9",
           "9"
         ],
-        "chord_symbol": "Gsusmaj7(#5, b9)",
+        "chord_symbol": "Gsusmaj7(b9, b13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -53821,11 +53821,11 @@
         "chord_tones": [
           "9",
           "4",
-          "#5",
+          "b13",
           "b7",
           "addmaj7"
         ],
-        "chord_symbol": "Bbsus7(#5, 9, addmaj7)",
+        "chord_symbol": "Bbsus7(9, b13, addmaj7)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -54051,11 +54051,11 @@
         "chord_tones": [
           "9",
           "4",
-          "#5",
+          "b13",
           "b7",
           "1"
         ],
-        "chord_symbol": "Bbsus7(#5, 9)",
+        "chord_symbol": "Bbsus7(9, b13)",
         "bass_note": 10,
         "superset_collections": [
           "Aeolian"
@@ -54286,11 +54286,11 @@
         "chord_tones": [
           "9",
           "4",
-          "#5",
+          "b13",
           "b7",
           "b9"
         ],
-        "chord_symbol": "Bbsus7(#5, b9)",
+        "chord_symbol": "Bbsus7(b9, b13)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -54377,10 +54377,10 @@
           "maj7",
           "9",
           "4",
-          "#5",
+          "b13",
           "13"
         ],
-        "chord_symbol": "Dbsusmaj7(#5, 9, 13)",
+        "chord_symbol": "Dbsusmaj7(9, 13, b13)",
         "bass_note": 1,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -54420,13 +54420,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "maj7",
           "9",
           "4",
           "#11"
         ],
-        "chord_symbol": "Esusmaj7(#5, 9, #11)",
+        "chord_symbol": "Esusmaj7(9, #11, b13)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -54515,11 +54515,11 @@
         "chord_tones": [
           "9",
           "4",
-          "#5",
+          "b13",
           "maj7",
           "1"
         ],
-        "chord_symbol": "Bbsusmaj7(#5, 9)",
+        "chord_symbol": "Bbsusmaj7(9, b13)",
         "bass_note": 10,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -54607,10 +54607,10 @@
           "addmaj7",
           "9",
           "4",
-          "#5",
+          "b13",
           "b7"
         ],
-        "chord_symbol": "Dbsus7(#5, 9, addmaj7)",
+        "chord_symbol": "Dbsus7(9, b13, addmaj7)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -54745,11 +54745,11 @@
         "chord_tones": [
           "9",
           "4",
-          "#5",
+          "b13",
           "maj7",
           "b9"
         ],
-        "chord_symbol": "Bbsusmaj7(#5, b9)",
+        "chord_symbol": "Bbsusmaj7(b9, b13)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -54958,11 +54958,11 @@
         "chord_tones": [
           "9",
           "4",
-          "#5",
+          "b13",
           "1",
           "b9"
         ],
-        "chord_symbol": "Bbsus(#5, b9)",
+        "chord_symbol": "Bbsus(b9, b13)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -55122,12 +55122,12 @@
         "inversion": "P4",
         "chord_tones": [
           "4",
-          "#5",
+          "b13",
           "1",
           "b9",
           "9"
         ],
-        "chord_symbol": "Gsus(#5, b9)",
+        "chord_symbol": "Gsus(b9, b13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -55267,9 +55267,9 @@
           "b9",
           "4",
           "#11",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Dsus7(#5, b9, #11)",
+        "chord_symbol": "Dsus7(b9, #11, b13)",
         "bass_note": 2,
         "superset_collections": [
           "Locrian"
@@ -56170,10 +56170,10 @@
           "b7",
           "b9",
           "4",
-          "#5",
+          "b13",
           "13"
         ],
-        "chord_symbol": "Dsus7(#5, b9, 13)",
+        "chord_symbol": "Dsus7(b9, 13, b13)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -56605,9 +56605,9 @@
           "1",
           "4",
           "#11",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Ebsus(#5, #11, 6)",
+        "chord_symbol": "Ebsus(#11, b13, 6)",
         "bass_note": 3,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -57670,13 +57670,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "1",
           "b9",
           "9",
           "4"
         ],
-        "chord_symbol": "Esus(#5, b9)",
+        "chord_symbol": "Esus(b9, b13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -58395,10 +58395,10 @@
           "b9",
           "4",
           "#11",
-          "#5",
+          "b13",
           "6"
         ],
-        "chord_symbol": "Bsus(#5, b9, #11, 6)",
+        "chord_symbol": "Bsus(b9, #11, b13, 6)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -58627,10 +58627,10 @@
           "b9",
           "4",
           "#11",
-          "#5",
+          "b13",
           "b7"
         ],
-        "chord_symbol": "Bsus7(#5, b9, #11)",
+        "chord_symbol": "Bsus7(b9, #11, b13)",
         "bass_note": 11,
         "superset_collections": [
           "Locrian"
@@ -58863,10 +58863,10 @@
           "b9",
           "4",
           "#11",
-          "#5",
+          "b13",
           "maj7"
         ],
-        "chord_symbol": "Bsusmaj7(#5, b9, #11)",
+        "chord_symbol": "Bsusmaj7(b9, #11, b13)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -59094,10 +59094,10 @@
           "b9",
           "4",
           "#11",
-          "#5",
+          "b13",
           "1"
         ],
-        "chord_symbol": "Bsus(#5, b9, #11)",
+        "chord_symbol": "Bsus(b9, #11, b13)",
         "bass_note": 11,
         "superset_collections": [
           "Locrian"
@@ -59619,9 +59619,9 @@
           "b9",
           "9",
           "4",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Ebsus(#5, b9, 6)",
+        "chord_symbol": "Ebsus(b9, b13, 6)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -59846,13 +59846,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "1",
           "b9",
           "4",
           "#11"
         ],
-        "chord_symbol": "Esus(#5, b9, #11)",
+        "chord_symbol": "Esus(b9, #11, b13)",
         "bass_note": 4,
         "superset_collections": [
           "Locrian"
@@ -62080,13 +62080,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "1",
           "9",
           "4",
           "#11"
         ],
-        "chord_symbol": "Esus(#5, 9, #11)",
+        "chord_symbol": "Esus(9, #11, b13)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -62852,11 +62852,11 @@
         "chord_tones": [
           "b9",
           "4",
-          "#5",
+          "b13",
           "13",
           "b7"
         ],
-        "chord_symbol": "Bsus7(#5, b9, 13)",
+        "chord_symbol": "Bsus7(b9, 13, b13)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -62935,9 +62935,9 @@
           "9",
           "4",
           "#11",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Dsus7(#5, 9, #11)",
+        "chord_symbol": "Dsus7(9, #11, b13)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -63063,11 +63063,11 @@
         "chord_tones": [
           "b9",
           "4",
-          "#5",
+          "b13",
           "13",
           "maj7"
         ],
-        "chord_symbol": "Bsusmaj7(#5, b9, 13)",
+        "chord_symbol": "Bsusmaj7(b9, 13, b13)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -63275,11 +63275,11 @@
         "chord_tones": [
           "b9",
           "4",
-          "#5",
+          "b13",
           "6",
           "1"
         ],
-        "chord_symbol": "Bsus(#5, b9, 6)",
+        "chord_symbol": "Bsus(b9, b13, 6)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -63512,11 +63512,11 @@
         "chord_tones": [
           "b9",
           "4",
-          "#5",
+          "b13",
           "b7",
           "addmaj7"
         ],
-        "chord_symbol": "Bsus7(#5, b9, addmaj7)",
+        "chord_symbol": "Bsus7(b9, b13, addmaj7)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -63750,11 +63750,11 @@
         "chord_tones": [
           "b9",
           "4",
-          "#5",
+          "b13",
           "b7",
           "1"
         ],
-        "chord_symbol": "Bsus7(#5, b9)",
+        "chord_symbol": "Bsus7(b9, b13)",
         "bass_note": 11,
         "superset_collections": [
           "Phrygian",
@@ -63843,10 +63843,10 @@
           "b7",
           "9",
           "4",
-          "#5",
+          "b13",
           "13"
         ],
-        "chord_symbol": "Dsus7(#5, 9, 13)",
+        "chord_symbol": "Dsus7(9, 13, b13)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -63968,11 +63968,11 @@
         "chord_tones": [
           "b9",
           "4",
-          "#5",
+          "b13",
           "maj7",
           "1"
         ],
-        "chord_symbol": "Bsusmaj7(#5, b9)",
+        "chord_symbol": "Bsusmaj7(b9, b13)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -64275,9 +64275,9 @@
           "b9",
           "4",
           "#11",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Ebsus(#5, b9, #11, 6)",
+        "chord_symbol": "Ebsus(b9, #11, b13, 6)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -65689,10 +65689,10 @@
           "1",
           "4",
           "#11",
-          "#5",
+          "b13",
           "6"
         ],
-        "chord_symbol": "Csus(#5, #11, 6)",
+        "chord_symbol": "Csus(#11, b13, 6)",
         "bass_note": 0,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -65917,10 +65917,10 @@
           "1",
           "4",
           "#11",
-          "#5",
+          "b13",
           "b7"
         ],
-        "chord_symbol": "Csus7(#5, #11)",
+        "chord_symbol": "Csus7(#11, b13)",
         "bass_note": 0,
         "superset_collections": [
           "Locrian"
@@ -66149,10 +66149,10 @@
           "1",
           "4",
           "#11",
-          "#5",
+          "b13",
           "maj7"
         ],
-        "chord_symbol": "Csusmaj7(#5, #11)",
+        "chord_symbol": "Csusmaj7(#11, b13)",
         "bass_note": 0,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -66428,13 +66428,13 @@
         "bass_name": "E",
         "inversion": "m6",
         "chord_tones": [
-          "#5",
+          "b13",
           "b9",
           "9",
           "4",
           "#11"
         ],
-        "chord_symbol": "Esus(#5, b9, #11)",
+        "chord_symbol": "Esus(b9, #11, b13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -68361,11 +68361,11 @@
         "chord_tones": [
           "1",
           "4",
-          "#5",
+          "b13",
           "13",
           "b7"
         ],
-        "chord_symbol": "Csus7(#5, 13)",
+        "chord_symbol": "Csus7(13, b13)",
         "bass_note": 0,
         "superset_collections": []
       },
@@ -68569,11 +68569,11 @@
         "chord_tones": [
           "1",
           "4",
-          "#5",
+          "b13",
           "13",
           "maj7"
         ],
-        "chord_symbol": "Csusmaj7(#5, 13)",
+        "chord_symbol": "Csusmaj7(13, b13)",
         "bass_note": 0,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -68617,9 +68617,9 @@
           "9",
           "4",
           "#11",
-          "#5"
+          "b13"
         ],
-        "chord_symbol": "Ebsus(6/9, #5, #11)",
+        "chord_symbol": "Ebsus(6/9, #11, b13)",
         "bass_note": 3,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -68795,11 +68795,11 @@
         "chord_tones": [
           "1",
           "4",
-          "#5",
+          "b13",
           "b7",
           "addmaj7"
         ],
-        "chord_symbol": "Csus7(#5, addmaj7)",
+        "chord_symbol": "Csus7(b13, addmaj7)",
         "bass_note": 0,
         "superset_collections": []
       },
@@ -69852,10 +69852,10 @@
           "maj7",
           "4",
           "#11",
-          "#5",
+          "b13",
           "13"
         ],
-        "chord_symbol": "Dbsusmaj7(#5, #11, 13)",
+        "chord_symbol": "Dbsusmaj7(#11, 13, b13)",
         "bass_note": 1,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -70080,10 +70080,10 @@
           "addmaj7",
           "4",
           "#11",
-          "#5",
+          "b13",
           "b7"
         ],
-        "chord_symbol": "Dbsus7(#5, #11, addmaj7)",
+        "chord_symbol": "Dbsus7(#11, b13, addmaj7)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -71161,11 +71161,11 @@
         "chord_tones": [
           "addmaj7",
           "4",
-          "#5",
+          "b13",
           "13",
           "b7"
         ],
-        "chord_symbol": "Dbsus7(#5, 13, addmaj7)",
+        "chord_symbol": "Dbsus7(13, b13, addmaj7)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -71797,10 +71797,10 @@
           "b7",
           "4",
           "#11",
-          "#5",
+          "b13",
           "13"
         ],
-        "chord_symbol": "Dsus7(#5, #11, 13)",
+        "chord_symbol": "Dsus7(#11, 13, b13)",
         "bass_note": 2,
         "superset_collections": []
       },
