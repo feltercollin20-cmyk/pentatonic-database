@@ -145,7 +145,7 @@ def name_interval(interval, has_major_3rd, has_minor_3rd, has_fourth, has_perfec
     elif interval == 7:
         return '5'
     elif interval == 8:
-        if has_minor_3rd or has_perfect_5th:
+        if has_minor_3rd or has_perfect_5th or (has_fourth and not has_major_3rd):
             return 'b13'
         return '#5'
     elif interval == 9:

@@ -190,7 +190,7 @@ function getChordMidiSequence(bassName, chordSymbol) {
   else if (isDiminished && /^(?:°7|dim7)/.test(suffix)) intervals.push(9);
   else if (suffix.includes('7')) intervals.push(10);
   if (extensions.includes('addmaj7')) intervals.push(11);
-  if (isSuspended && extensions.includes('#5')) {
+  if (isSuspended && (extensions.includes('#5') || extensions.includes('b13'))) {
     intervals = intervals.filter(interval => interval !== 7);
     intervals.push(8);
   }
