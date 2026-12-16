@@ -446,7 +446,7 @@
     "forte": "5-4",
     "interval_structure": "m2-m2-m2-m3-TT",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -1136,7 +1136,7 @@
           "addmaj7",
           "4"
         ],
-        "chord_symbol": "E+11(13, addmaj7)",
+        "chord_symbol": "Esus7(#5, 13, addmaj7)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -1482,7 +1482,7 @@
     "interval_structure": "m2-m2-m2-m6-m2",
     "pentatonic_reference": [
       "Mode of Chromatic Pentatonic",
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -2586,7 +2586,7 @@
           "1",
           "4"
         ],
-        "chord_symbol": "E+11(13)",
+        "chord_symbol": "Esus7(#5, 13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -3569,7 +3569,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "C+(b9, 11)",
+        "chord_symbol": "Csus(#5, b9)",
         "bass_note": 0,
         "superset_collections": []
       },
@@ -3832,7 +3832,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "E+11(b9, 13)",
+        "chord_symbol": "Esus7(#5, b9, 13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -4595,7 +4595,7 @@
     "forte": "5-15",
     "interval_structure": "m2-m2-M3-M2-M3",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -4829,7 +4829,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Db+maj7(b9, 11)",
+        "chord_symbol": "Dbsusmaj7(#5, b9)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -4871,7 +4871,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "E+11(13)",
+        "chord_symbol": "Esus7(#5, 9, 13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -5216,7 +5216,7 @@
     "forte": "5-5",
     "interval_structure": "m2-m2-M3-P4-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -5878,7 +5878,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "D+11(addmaj7)",
+        "chord_symbol": "Dsus7(#5, addmaj7)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -6669,7 +6669,7 @@
     "forte": "5-4",
     "interval_structure": "m2-m2-TT-m3-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -6724,7 +6724,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Eb+11(13, addmaj7)",
+        "chord_symbol": "Ebsus7(#5, 13, addmaj7)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -6945,7 +6945,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+11(#11, 13)",
+        "chord_symbol": "Esus7(#5, #11, 13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -7609,7 +7609,7 @@
           "13",
           "b7"
         ],
-        "chord_symbol": "G+11(#11, 13)",
+        "chord_symbol": "Gsus7(#5, #11, 13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -7706,7 +7706,7 @@
     "interval_structure": "m2-M2-m2-M2-TT",
     "pentatonic_reference": [
       "OCT 0,1 Pentatonic Subset",
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -7828,7 +7828,7 @@
           "13",
           "maj7"
         ],
-        "chord_symbol": "G+maj7(11, #11, 13)",
+        "chord_symbol": "Gsusmaj7(#5, #11, 13)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -8057,7 +8057,7 @@
           "6",
           "1"
         ],
-        "chord_symbol": "G+(11, #11, 6)",
+        "chord_symbol": "Gsus(#5, #11, 6)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -8277,7 +8277,7 @@
           "6",
           "b9"
         ],
-        "chord_symbol": "G+(b9, 11, #11, 6)",
+        "chord_symbol": "Gsus(#5, b9, #11, 6)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -8452,7 +8452,7 @@
           "1",
           "4"
         ],
-        "chord_symbol": "E+maj7(13)",
+        "chord_symbol": "Esusmaj7(#5, 13)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -8498,7 +8498,7 @@
           "6",
           "9"
         ],
-        "chord_symbol": "G+(6/9, 11, #11)",
+        "chord_symbol": "Gsus(6/9, #5, #11)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -8834,7 +8834,7 @@
     "forte": "5-3",
     "interval_structure": "m2-M2-m2-P5-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -9162,7 +9162,7 @@
           "b7",
           "addmaj7"
         ],
-        "chord_symbol": "G+11(#11, addmaj7)",
+        "chord_symbol": "Gsus7(#5, #11, addmaj7)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -9393,7 +9393,7 @@
           "b7",
           "1"
         ],
-        "chord_symbol": "G+11(#11)",
+        "chord_symbol": "Gsus7(#5, #11)",
         "bass_note": 7,
         "superset_collections": [
           "Locrian"
@@ -9629,7 +9629,7 @@
           "b7",
           "b9"
         ],
-        "chord_symbol": "G+11(b9, #11)",
+        "chord_symbol": "Gsus7(#5, b9, #11)",
         "bass_note": 7,
         "superset_collections": [
           "Locrian"
@@ -9815,7 +9815,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "E+maj7(b9, 11, 13)",
+        "chord_symbol": "Esusmaj7(#5, b9, 13)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -9857,7 +9857,7 @@
           "b7",
           "9"
         ],
-        "chord_symbol": "G+11(#11)",
+        "chord_symbol": "Gsus7(#5, 9, #11)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -10526,7 +10526,7 @@
           "maj7",
           "1"
         ],
-        "chord_symbol": "G+maj7(11, #11)",
+        "chord_symbol": "Gsusmaj7(#5, #11)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -10631,7 +10631,7 @@
     "forte": "5-29",
     "interval_structure": "m2-M2-m3-M2-M3",
     "pentatonic_reference": [
-      "Major Pentatonic 2 alterations"
+      "Major Pentatonic 1 alteration"
     ],
     "voicings": [
       {
@@ -10754,7 +10754,7 @@
           "maj7",
           "b9"
         ],
-        "chord_symbol": "G+maj7(b9, 11, #11)",
+        "chord_symbol": "Gsusmaj7(#5, b9, #11)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -10867,7 +10867,7 @@
     "interval_structure": "m2-M2-m3-m3-m3",
     "pentatonic_reference": [
       "OCT 0,1 Pentatonic Subset",
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -10896,7 +10896,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Db+maj7(11)",
+        "chord_symbol": "Dbsusmaj7(#5, 9)",
         "bass_note": 1,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -10942,7 +10942,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "E+maj7(13)",
+        "chord_symbol": "Esusmaj7(#5, 9, 13)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -10988,7 +10988,7 @@
           "maj7",
           "9"
         ],
-        "chord_symbol": "G+maj7(9, 11, #11)",
+        "chord_symbol": "Gsusmaj7(#5, 9, #11)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -11096,7 +11096,7 @@
     "interval_structure": "m2-M2-m3-M3-M2",
     "pentatonic_reference": [
       "OCT 0,1 Pentatonic Subset",
-      "Major Pentatonic 2 alterations"
+      "Major Pentatonic 1 alteration"
     ],
     "voicings": [
       {
@@ -11340,7 +11340,7 @@
     "forte": "5-Z36",
     "interval_structure": "m2-M2-m3-P4-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 1 alteration"
     ],
     "voicings": [
       {
@@ -11668,7 +11668,7 @@
           "1",
           "b9"
         ],
-        "chord_symbol": "G+(b9, 11, #11)",
+        "chord_symbol": "Gsus(#5, b9, #11)",
         "bass_note": 7,
         "superset_collections": [
           "Locrian"
@@ -11902,7 +11902,7 @@
           "1",
           "9"
         ],
-        "chord_symbol": "G+(9, 11, #11)",
+        "chord_symbol": "Gsus(#5, 9, #11)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -12057,7 +12057,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "D+11(b9, addmaj7)",
+        "chord_symbol": "Dsus7(#5, b9, addmaj7)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -12573,7 +12573,7 @@
           "b9",
           "9"
         ],
-        "chord_symbol": "G+(b9, 11, #11)",
+        "chord_symbol": "Gsus(#5, b9, #11)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -12915,7 +12915,7 @@
     "forte": "5-11",
     "interval_structure": "m2-M2-P4-m3-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 2 alterations"
+      "Major Pentatonic 1 alteration"
     ],
     "voicings": [
       {
@@ -12970,7 +12970,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Eb+11(13)",
+        "chord_symbol": "Ebsus7(#5, 13)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -13199,7 +13199,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+maj7(11, #11, 13)",
+        "chord_symbol": "Esusmaj7(#5, #11, 13)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -13351,7 +13351,7 @@
     "forte": "5-8",
     "interval_structure": "m2-M2-TT-M2-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -13765,7 +13765,7 @@
     "forte": "5-6",
     "interval_structure": "m2-m3-m2-m2-TT",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -14141,7 +14141,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "B+(b9, 11, #11)",
+        "chord_symbol": "Bsus(#5, b9, #11)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -14461,7 +14461,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "E+(b9, 11, 6)",
+        "chord_symbol": "Esus(#5, b9, 6)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -14812,7 +14812,7 @@
     "forte": "5-6",
     "interval_structure": "m2-m3-m2-TT-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -15246,7 +15246,7 @@
     "forte": "5-30",
     "interval_structure": "m2-m3-M2-M2-M3",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 1 alteration"
     ],
     "voicings": [
       {
@@ -15458,7 +15458,7 @@
     "interval_structure": "m2-m3-M2-m3-m3",
     "pentatonic_reference": [
       "OCT 0,1 Pentatonic Subset",
-      "Major Pentatonic 2 alterations"
+      "Major Pentatonic 1 alteration"
     ],
     "voicings": [
       {
@@ -15533,7 +15533,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "E+(6/9, 11)",
+        "chord_symbol": "Esus(6/9, #5)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -15687,7 +15687,7 @@
     "interval_structure": "m2-m3-M2-M3-M2",
     "pentatonic_reference": [
       "OCT 0,1 Pentatonic Subset",
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -15915,7 +15915,7 @@
     "forte": "5-14",
     "interval_structure": "m2-m3-M2-P4-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 1 alteration"
     ],
     "voicings": [
       {
@@ -16295,7 +16295,7 @@
           "#5",
           "6"
         ],
-        "chord_symbol": "B+(b9, 11, 6)",
+        "chord_symbol": "Bsus(#5, b9, 6)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -16523,7 +16523,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "B+11(b9)",
+        "chord_symbol": "Bsus7(#5, b9)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -16614,7 +16614,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "D+11(addmaj7)",
+        "chord_symbol": "Dsus7(#5, 9, addmaj7)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -16753,7 +16753,7 @@
           "#5",
           "maj7"
         ],
-        "chord_symbol": "B+maj7(b9, 11)",
+        "chord_symbol": "Bsusmaj7(#5, b9)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -16964,7 +16964,7 @@
           "#5",
           "1"
         ],
-        "chord_symbol": "B+(b9, 11)",
+        "chord_symbol": "Bsus(#5, b9)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -17428,7 +17428,7 @@
     "forte": "5-Z37",
     "interval_structure": "m2-m3-M3-m3-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 1 alteration"
     ],
     "voicings": [
       {
@@ -17483,7 +17483,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Eb+11(b9, 13)",
+        "chord_symbol": "Ebsus7(#5, b9, 13)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -17712,7 +17712,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+(11, #11, 6)",
+        "chord_symbol": "Esus(#5, #11, 6)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -17864,7 +17864,7 @@
     "forte": "5-11",
     "interval_structure": "m2-m3-P4-M2-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 2 alterations"
+      "Major Pentatonic 1 alteration"
     ],
     "voicings": [
       {
@@ -18075,7 +18075,7 @@
     "forte": "5-4",
     "interval_structure": "m2-m3-TT-m2-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -18502,7 +18502,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "C+(b9, 11, #11)",
+        "chord_symbol": "Csus(#5, b9, #11)",
         "bass_note": 0,
         "superset_collections": [
           "Locrian"
@@ -18790,7 +18790,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "E+(b9, 11, 6)",
+        "chord_symbol": "Esus(#5, b9, 6)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -19161,7 +19161,7 @@
     "forte": "5-7",
     "interval_structure": "m2-M3-m2-P4-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -20274,7 +20274,7 @@
           "#5",
           "6"
         ],
-        "chord_symbol": "C+(b9, 11, 6)",
+        "chord_symbol": "Csus(#5, b9, 6)",
         "bass_note": 0,
         "superset_collections": []
       },
@@ -20485,7 +20485,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "C+11(b9)",
+        "chord_symbol": "Csus7(#5, b9)",
         "bass_note": 0,
         "superset_collections": [
           "Phrygian",
@@ -20722,7 +20722,7 @@
           "#5",
           "maj7"
         ],
-        "chord_symbol": "C+maj7(b9, 11)",
+        "chord_symbol": "Csusmaj7(#5, b9)",
         "bass_note": 0,
         "superset_collections": []
       },
@@ -20764,7 +20764,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Eb+11(13)",
+        "chord_symbol": "Ebsus7(#5, 9, 13)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -20988,7 +20988,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+(b9, 11, #11, 6)",
+        "chord_symbol": "Esus(#5, b9, #11, 6)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -21543,7 +21543,7 @@
     "forte": "5-7",
     "interval_structure": "m2-P4-m2-m2-M3",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -21780,7 +21780,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "Db+maj7(11, #11)",
+        "chord_symbol": "Dbsusmaj7(#5, #11)",
         "bass_note": 1,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -22204,7 +22204,7 @@
     "forte": "5-7",
     "interval_structure": "m2-P4-m2-M3-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -22411,7 +22411,7 @@
     "forte": "5-Z18",
     "interval_structure": "m2-P4-M2-m2-m3",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -22622,7 +22622,7 @@
     "forte": "5-24",
     "interval_structure": "m2-P4-M2-M2-M2",
     "pentatonic_reference": [
-      "Major Pentatonic 2 alterations"
+      "Major Pentatonic 1 alteration"
     ],
     "voicings": [
       {
@@ -22854,7 +22854,7 @@
     "forte": "5-14",
     "interval_structure": "m2-P4-M2-m3-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 1 alteration"
     ],
     "voicings": [
       {
@@ -23062,7 +23062,7 @@
     "interval_structure": "m2-P4-m3-m2-M2",
     "pentatonic_reference": [
       "OCT 0,1 Pentatonic Subset",
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -23091,7 +23091,7 @@
           "#5",
           "13"
         ],
-        "chord_symbol": "Db+maj7(13)",
+        "chord_symbol": "Dbsusmaj7(#5, 13)",
         "bass_note": 1,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -23137,7 +23137,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+(6/9, 11, #11)",
+        "chord_symbol": "Esus(6/9, #5, #11)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -23288,7 +23288,7 @@
     "forte": "5-Z36",
     "interval_structure": "m2-P4-m3-M2-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 1 alteration"
     ],
     "voicings": [
       {
@@ -23315,7 +23315,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "Db+11(addmaj7)",
+        "chord_symbol": "Dbsus7(#5, addmaj7)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -23499,7 +23499,7 @@
     "forte": "5-5",
     "interval_structure": "m2-P4-M3-m2-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -23958,7 +23958,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "D+11(#11, addmaj7)",
+        "chord_symbol": "Dsus7(#5, #11, addmaj7)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -24145,7 +24145,7 @@
     "forte": "5-6",
     "interval_structure": "m2-TT-m2-m3-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -24831,7 +24831,7 @@
           "#5",
           "13"
         ],
-        "chord_symbol": "D+11(13, addmaj7)",
+        "chord_symbol": "Dsus7(#5, 13, addmaj7)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -25204,7 +25204,7 @@
     "forte": "5-3",
     "interval_structure": "m2-P5-m2-M2-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -25259,7 +25259,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "Eb+11(#11, 13)",
+        "chord_symbol": "Ebsus7(#5, #11, 13)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -25619,7 +25619,7 @@
     "interval_structure": "m2-m6-m2-m2-m2",
     "pentatonic_reference": [
       "Mode of Chromatic Pentatonic",
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -26729,7 +26729,7 @@
           "1",
           "4"
         ],
-        "chord_symbol": "E+11(addmaj7)",
+        "chord_symbol": "Esus7(#5, addmaj7)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -27173,7 +27173,7 @@
           "b7",
           "4"
         ],
-        "chord_symbol": "Gb+11(#11, 13)",
+        "chord_symbol": "Gbsus7(#5, #11, 13)",
         "bass_note": 6,
         "superset_collections": []
       },
@@ -28078,7 +28078,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "E+11(b9, addmaj7)",
+        "chord_symbol": "Esus7(#5, b9, addmaj7)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -28594,7 +28594,7 @@
           "maj7",
           "4"
         ],
-        "chord_symbol": "Gb+maj7(11, #11, 13)",
+        "chord_symbol": "Gbsusmaj7(#5, #11, 13)",
         "bass_note": 6,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -29186,7 +29186,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Db+maj7(b9, 11)",
+        "chord_symbol": "Dbsusmaj7(#5, b9)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -29233,7 +29233,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "E+11(addmaj7)",
+        "chord_symbol": "Esus7(#5, 9, addmaj7)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -29604,7 +29604,7 @@
     "interval_structure": "M2-m2-m3-P4-m2",
     "pentatonic_reference": [
       "OCT 2,3 Pentatonic Subset",
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -29710,7 +29710,7 @@
           "1",
           "4"
         ],
-        "chord_symbol": "Gb+(11, #11, 6)",
+        "chord_symbol": "Gbsus(#5, #11, 6)",
         "bass_note": 6,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -30348,7 +30348,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "D+11(b9)",
+        "chord_symbol": "Dsus7(#5, b9)",
         "bass_note": 2,
         "superset_collections": [
           "Phrygian",
@@ -30641,7 +30641,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "Gb+(b9, 11, #11, 6)",
+        "chord_symbol": "Gbsus(#5, b9, #11, 6)",
         "bass_note": 6,
         "superset_collections": []
       },
@@ -31273,7 +31273,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Eb+maj7(13)",
+        "chord_symbol": "Ebsusmaj7(#5, 13)",
         "bass_note": 3,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -31319,7 +31319,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "Gb+(6/9, 11, #11)",
+        "chord_symbol": "Gbsus(6/9, #5, #11)",
         "bass_note": 6,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -31515,7 +31515,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+11(#11, addmaj7)",
+        "chord_symbol": "Esus7(#5, #11, addmaj7)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -32851,7 +32851,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "E+11(b9)",
+        "chord_symbol": "Esus7(#5, b9)",
         "bass_note": 4,
         "superset_collections": [
           "Phrygian",
@@ -33350,7 +33350,7 @@
           "addmaj7",
           "4"
         ],
-        "chord_symbol": "Gb+11(#11, addmaj7)",
+        "chord_symbol": "Gbsus7(#5, #11, addmaj7)",
         "bass_note": 6,
         "superset_collections": []
       },
@@ -34009,7 +34009,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "E+11",
+        "chord_symbol": "Esus7(#5, 9)",
         "bass_note": 4,
         "superset_collections": [
           "Aeolian"
@@ -34392,7 +34392,7 @@
     "forte": "5-24",
     "interval_structure": "M2-M2-M2-P4-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 2 alterations"
+      "Major Pentatonic 1 alteration"
     ],
     "voicings": [
       {
@@ -34496,7 +34496,7 @@
           "1",
           "4"
         ],
-        "chord_symbol": "Gb+11(#11)",
+        "chord_symbol": "Gbsus7(#5, #11)",
         "bass_note": 6,
         "superset_collections": [
           "Locrian"
@@ -35134,7 +35134,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "D+11",
+        "chord_symbol": "Dsus7(#5, 9)",
         "bass_note": 2,
         "superset_collections": [
           "Aeolian"
@@ -35432,7 +35432,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "Gb+11(b9, #11)",
+        "chord_symbol": "Gbsus7(#5, b9, #11)",
         "bass_note": 6,
         "superset_collections": [
           "Locrian"
@@ -36056,7 +36056,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Eb+maj7(b9, 11, 13)",
+        "chord_symbol": "Ebsusmaj7(#5, b9, 13)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -36098,7 +36098,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "Gb+11(#11)",
+        "chord_symbol": "Gbsus7(#5, 9, #11)",
         "bass_note": 6,
         "superset_collections": []
       },
@@ -36286,7 +36286,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+11(#11)",
+        "chord_symbol": "Esus7(#5, #11)",
         "bass_note": 4,
         "superset_collections": [
           "Locrian"
@@ -37111,7 +37111,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "C+(9, 11, #11)",
+        "chord_symbol": "Csus(#5, 9, #11)",
         "bass_note": 0,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -37403,7 +37403,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "E+11(b9)",
+        "chord_symbol": "Esus7(#5, b9)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -37876,7 +37876,7 @@
           "1",
           "4"
         ],
-        "chord_symbol": "Gb+maj7(11, #11)",
+        "chord_symbol": "Gbsusmaj7(#5, #11)",
         "bass_note": 6,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -38851,7 +38851,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "Gb+maj7(b9, 11, #11)",
+        "chord_symbol": "Gbsusmaj7(#5, b9, #11)",
         "bass_note": 6,
         "superset_collections": []
       },
@@ -38993,7 +38993,7 @@
           "#5",
           "6"
         ],
-        "chord_symbol": "C+(6/9, 11)",
+        "chord_symbol": "Csus(6/9, #5)",
         "bass_note": 0,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -39223,7 +39223,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "C+11",
+        "chord_symbol": "Csus7(#5, 9)",
         "bass_note": 0,
         "superset_collections": [
           "Aeolian"
@@ -39457,7 +39457,7 @@
           "#5",
           "maj7"
         ],
-        "chord_symbol": "C+maj7(11)",
+        "chord_symbol": "Csusmaj7(#5, 9)",
         "bass_note": 0,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -39503,7 +39503,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Eb+maj7(13)",
+        "chord_symbol": "Ebsusmaj7(#5, 9, 13)",
         "bass_note": 3,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -39549,7 +39549,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "Gb+maj7(9, 11, #11)",
+        "chord_symbol": "Gbsusmaj7(#5, 9, #11)",
         "bass_note": 6,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -39749,7 +39749,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+11(b9, #11)",
+        "chord_symbol": "Esus7(#5, b9, #11)",
         "bass_note": 4,
         "superset_collections": [
           "Locrian"
@@ -40600,7 +40600,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "Db+maj7(b9, 11, #11)",
+        "chord_symbol": "Dbsusmaj7(#5, b9, #11)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -41122,7 +41122,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "Gb+(b9, 11, #11)",
+        "chord_symbol": "Gbsus(#5, b9, #11)",
         "bass_note": 6,
         "superset_collections": [
           "Locrian"
@@ -41703,7 +41703,7 @@
     "interval_structure": "M2-M3-M2-m3-m2",
     "pentatonic_reference": [
       "OCT 2,3 Pentatonic Subset",
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -41809,7 +41809,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "Gb+(9, 11, #11)",
+        "chord_symbol": "Gbsus(#5, 9, #11)",
         "bass_note": 6,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -41958,7 +41958,7 @@
           "#5",
           "13"
         ],
-        "chord_symbol": "Db+maj7(b9, 11, 13)",
+        "chord_symbol": "Dbsusmaj7(#5, b9, 13)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -42000,7 +42000,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+11(#11)",
+        "chord_symbol": "Esus7(#5, 9, #11)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -42146,7 +42146,7 @@
     "interval_structure": "M2-M3-m3-M2-m2",
     "pentatonic_reference": [
       "OCT 2,3 Pentatonic Subset",
-      "Major Pentatonic 2 alterations"
+      "Major Pentatonic 1 alteration"
     ],
     "voicings": [
       {
@@ -42177,7 +42177,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "Db+11(b9, addmaj7)",
+        "chord_symbol": "Dbsus7(#5, b9, addmaj7)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -42853,7 +42853,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "D+11(#11)",
+        "chord_symbol": "Dsus7(#5, #11)",
         "bass_note": 2,
         "superset_collections": [
           "Locrian"
@@ -43138,7 +43138,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "Gb+(b9, 11, #11)",
+        "chord_symbol": "Gbsus(#5, b9, #11)",
         "bass_note": 6,
         "superset_collections": []
       },
@@ -43774,7 +43774,7 @@
           "#5",
           "13"
         ],
-        "chord_symbol": "D+11(13)",
+        "chord_symbol": "Dsus7(#5, 13)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -44208,7 +44208,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "Eb+maj7(11, #11, 13)",
+        "chord_symbol": "Ebsusmaj7(#5, #11, 13)",
         "bass_note": 3,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -44901,7 +44901,7 @@
           "b7",
           "addmaj7"
         ],
-        "chord_symbol": "G+11(13, addmaj7)",
+        "chord_symbol": "Gsus7(#5, 13, addmaj7)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -45108,7 +45108,7 @@
           "b7",
           "1"
         ],
-        "chord_symbol": "G+11(13)",
+        "chord_symbol": "Gsus7(#5, 13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -45315,7 +45315,7 @@
           "b7",
           "b9"
         ],
-        "chord_symbol": "G+11(b9, 13)",
+        "chord_symbol": "Gsus7(#5, b9, 13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -45480,7 +45480,7 @@
           "b9",
           "4"
         ],
-        "chord_symbol": "E+maj7(b9, 11)",
+        "chord_symbol": "Esusmaj7(#5, b9)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -45522,7 +45522,7 @@
           "b7",
           "9"
         ],
-        "chord_symbol": "G+11(13)",
+        "chord_symbol": "Gsus7(#5, 9, 13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -46154,7 +46154,7 @@
           "maj7",
           "1"
         ],
-        "chord_symbol": "G+maj7(13)",
+        "chord_symbol": "Gsusmaj7(#5, 13)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -46200,7 +46200,7 @@
           "#5",
           "6"
         ],
-        "chord_symbol": "Bb+(6/9, 11, #11)",
+        "chord_symbol": "Bbsus(6/9, #5, #11)",
         "bass_note": 10,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -46374,7 +46374,7 @@
           "maj7",
           "b9"
         ],
-        "chord_symbol": "G+maj7(b9, 11, 13)",
+        "chord_symbol": "Gsusmaj7(#5, b9, 13)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -46416,7 +46416,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "Bb+11(#11)",
+        "chord_symbol": "Bbsus7(#5, 9, #11)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -46550,7 +46550,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "E+maj7(11)",
+        "chord_symbol": "Esusmaj7(#5, 9)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -46596,7 +46596,7 @@
           "maj7",
           "9"
         ],
-        "chord_symbol": "G+maj7(13)",
+        "chord_symbol": "Gsusmaj7(#5, 9, 13)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -46642,7 +46642,7 @@
           "#5",
           "maj7"
         ],
-        "chord_symbol": "Bb+maj7(9, 11, #11)",
+        "chord_symbol": "Bbsusmaj7(#5, 9, #11)",
         "bass_note": 10,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -46871,7 +46871,7 @@
           "#5",
           "1"
         ],
-        "chord_symbol": "Bb+(9, 11, #11)",
+        "chord_symbol": "Bbsus(#5, 9, #11)",
         "bass_note": 10,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -46931,7 +46931,7 @@
     "forte": "5-Z18",
     "interval_structure": "m3-m2-M2-P4-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -47086,7 +47086,7 @@
           "#5",
           "b9"
         ],
-        "chord_symbol": "Bb+(b9, 11, #11)",
+        "chord_symbol": "Bbsus(#5, b9, #11)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -47255,7 +47255,7 @@
           "1",
           "b9"
         ],
-        "chord_symbol": "G+(b9, 11, 6)",
+        "chord_symbol": "Gsus(#5, b9, 6)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -47476,7 +47476,7 @@
           "1",
           "9"
         ],
-        "chord_symbol": "G+(6/9, 11)",
+        "chord_symbol": "Gsus(6/9, #5)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -47629,7 +47629,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "D+11(b9)",
+        "chord_symbol": "Dsus7(#5, b9)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -48132,7 +48132,7 @@
           "b9",
           "9"
         ],
-        "chord_symbol": "G+(b9, 11, 6)",
+        "chord_symbol": "Gsus(#5, b9, 6)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -48501,7 +48501,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Eb+(b9, 11, 6)",
+        "chord_symbol": "Ebsus(#5, b9, 6)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -48731,7 +48731,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+maj7(11, #11)",
+        "chord_symbol": "Esusmaj7(#5, #11)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -49413,7 +49413,7 @@
           "addmaj7",
           "1"
         ],
-        "chord_symbol": "G+11(addmaj7)",
+        "chord_symbol": "Gsus7(#5, addmaj7)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -49640,7 +49640,7 @@
           "addmaj7",
           "b9"
         ],
-        "chord_symbol": "G+11(b9, addmaj7)",
+        "chord_symbol": "Gsus7(#5, b9, addmaj7)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -49834,7 +49834,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "E+maj7(b9, 11)",
+        "chord_symbol": "Esusmaj7(#5, b9)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -49881,7 +49881,7 @@
           "addmaj7",
           "9"
         ],
-        "chord_symbol": "G+11(addmaj7)",
+        "chord_symbol": "Gsus7(#5, 9, addmaj7)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -50582,7 +50582,7 @@
           "1",
           "b9"
         ],
-        "chord_symbol": "G+11(b9)",
+        "chord_symbol": "Gsus7(#5, b9)",
         "bass_note": 7,
         "superset_collections": [
           "Phrygian",
@@ -50819,7 +50819,7 @@
           "1",
           "9"
         ],
-        "chord_symbol": "G+11",
+        "chord_symbol": "Gsus7(#5, 9)",
         "bass_note": 7,
         "superset_collections": [
           "Aeolian"
@@ -51516,7 +51516,7 @@
           "b9",
           "9"
         ],
-        "chord_symbol": "G+11(b9)",
+        "chord_symbol": "Gsus7(#5, b9)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -51935,7 +51935,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Eb+(6/9, 11)",
+        "chord_symbol": "Ebsus(6/9, #5)",
         "bass_note": 3,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -52181,7 +52181,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+maj7(b9, 11, #11)",
+        "chord_symbol": "Esusmaj7(#5, b9, #11)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -52890,7 +52890,7 @@
           "1",
           "b9"
         ],
-        "chord_symbol": "G+maj7(b9, 11)",
+        "chord_symbol": "Gsusmaj7(#5, b9)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -52932,7 +52932,7 @@
           "13",
           "b7"
         ],
-        "chord_symbol": "Bb+11(13)",
+        "chord_symbol": "Bbsus7(#5, 9, 13)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -53016,7 +53016,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "Db+maj7(9, 11, #11)",
+        "chord_symbol": "Dbsusmaj7(#5, 9, #11)",
         "bass_note": 1,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -53109,7 +53109,7 @@
           "1",
           "9"
         ],
-        "chord_symbol": "G+maj7(11)",
+        "chord_symbol": "Gsusmaj7(#5, 9)",
         "bass_note": 7,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -53155,7 +53155,7 @@
           "13",
           "maj7"
         ],
-        "chord_symbol": "Bb+maj7(13)",
+        "chord_symbol": "Bbsusmaj7(#5, 9, 13)",
         "bass_note": 10,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -53384,7 +53384,7 @@
           "6",
           "1"
         ],
-        "chord_symbol": "Bb+(6/9, 11)",
+        "chord_symbol": "Bbsus(6/9, #5)",
         "bass_note": 10,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -53599,7 +53599,7 @@
           "6",
           "b9"
         ],
-        "chord_symbol": "Bb+(b9, 11, 6)",
+        "chord_symbol": "Bbsus(#5, b9, 6)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -53778,7 +53778,7 @@
           "b9",
           "9"
         ],
-        "chord_symbol": "G+maj7(b9, 11)",
+        "chord_symbol": "Gsusmaj7(#5, b9)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -53825,7 +53825,7 @@
           "b7",
           "addmaj7"
         ],
-        "chord_symbol": "Bb+11(addmaj7)",
+        "chord_symbol": "Bbsus7(#5, 9, addmaj7)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -54055,7 +54055,7 @@
           "b7",
           "1"
         ],
-        "chord_symbol": "Bb+11",
+        "chord_symbol": "Bbsus7(#5, 9)",
         "bass_note": 10,
         "superset_collections": [
           "Aeolian"
@@ -54122,7 +54122,7 @@
     "pentatonic_reference": [
       "OCT 2,3 Pentatonic Subset",
       "Mode of Major b2 Pentatonic",
-      "Major Pentatonic 2 alterations"
+      "Major Pentatonic 1 alteration"
     ],
     "voicings": [
       {
@@ -54290,7 +54290,7 @@
           "b7",
           "b9"
         ],
-        "chord_symbol": "Bb+11(b9)",
+        "chord_symbol": "Bbsus7(#5, b9)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -54380,7 +54380,7 @@
           "#5",
           "13"
         ],
-        "chord_symbol": "Db+maj7(13)",
+        "chord_symbol": "Dbsusmaj7(#5, 9, 13)",
         "bass_note": 1,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -54426,7 +54426,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+maj7(9, 11, #11)",
+        "chord_symbol": "Esusmaj7(#5, 9, #11)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -54519,7 +54519,7 @@
           "maj7",
           "1"
         ],
-        "chord_symbol": "Bb+maj7(11)",
+        "chord_symbol": "Bbsusmaj7(#5, 9)",
         "bass_note": 10,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -54580,7 +54580,7 @@
     "interval_structure": "m3-m3-m3-M2-m2",
     "pentatonic_reference": [
       "OCT 2,3 Pentatonic Subset",
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -54610,7 +54610,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "Db+11(addmaj7)",
+        "chord_symbol": "Dbsus7(#5, 9, addmaj7)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -54749,7 +54749,7 @@
           "maj7",
           "b9"
         ],
-        "chord_symbol": "Bb+maj7(b9, 11)",
+        "chord_symbol": "Bbsusmaj7(#5, b9)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -54962,7 +54962,7 @@
           "1",
           "b9"
         ],
-        "chord_symbol": "Bb+(b9, 11)",
+        "chord_symbol": "Bbsus(#5, b9)",
         "bass_note": 10,
         "superset_collections": []
       },
@@ -55127,7 +55127,7 @@
           "b9",
           "9"
         ],
-        "chord_symbol": "G+(b9, 11)",
+        "chord_symbol": "Gsus(#5, b9)",
         "bass_note": 7,
         "superset_collections": []
       },
@@ -55269,7 +55269,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "D+11(b9, #11)",
+        "chord_symbol": "Dsus7(#5, b9, #11)",
         "bass_note": 2,
         "superset_collections": [
           "Locrian"
@@ -56173,7 +56173,7 @@
           "#5",
           "13"
         ],
-        "chord_symbol": "D+11(b9, 13)",
+        "chord_symbol": "Dsus7(#5, b9, 13)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -56607,7 +56607,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "Eb+(11, #11, 6)",
+        "chord_symbol": "Ebsus(#5, #11, 6)",
         "bass_note": 3,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -57676,7 +57676,7 @@
           "9",
           "4"
         ],
-        "chord_symbol": "E+(b9, 11)",
+        "chord_symbol": "Esus(#5, b9)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -58021,7 +58021,7 @@
     "forte": "5-7",
     "interval_structure": "M3-m2-m2-P4-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -58398,7 +58398,7 @@
           "#5",
           "6"
         ],
-        "chord_symbol": "B+(b9, 11, #11, 6)",
+        "chord_symbol": "Bsus(#5, b9, #11, 6)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -58630,7 +58630,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "B+11(b9, #11)",
+        "chord_symbol": "Bsus7(#5, b9, #11)",
         "bass_note": 11,
         "superset_collections": [
           "Locrian"
@@ -58866,7 +58866,7 @@
           "#5",
           "maj7"
         ],
-        "chord_symbol": "B+maj7(b9, 11, #11)",
+        "chord_symbol": "Bsusmaj7(#5, b9, #11)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -59097,7 +59097,7 @@
           "#5",
           "1"
         ],
-        "chord_symbol": "B+(b9, 11, #11)",
+        "chord_symbol": "Bsus(#5, b9, #11)",
         "bass_note": 11,
         "superset_collections": [
           "Locrian"
@@ -59621,7 +59621,7 @@
           "4",
           "#5"
         ],
-        "chord_symbol": "Eb+(b9, 11, 6)",
+        "chord_symbol": "Ebsus(#5, b9, 6)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -59852,7 +59852,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+(b9, 11, #11)",
+        "chord_symbol": "Esus(#5, b9, #11)",
         "bass_note": 4,
         "superset_collections": [
           "Locrian"
@@ -61797,7 +61797,7 @@
     "interval_structure": "M3-M2-M2-m3-m2",
     "pentatonic_reference": [
       "Mode of Major b6 Pentatonic",
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 1 alteration"
     ],
     "voicings": [
       {
@@ -62086,7 +62086,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+(9, 11, #11)",
+        "chord_symbol": "Esus(#5, 9, #11)",
         "bass_note": 4,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -62245,7 +62245,7 @@
       "Mode of Aeolian Pentatonic",
       "Mode of Locrian Pentatonic",
       "Mode of Minor 7b5 Pentatonic",
-      "Major Pentatonic 2 alterations"
+      "Major Pentatonic 1 alteration"
     ],
     "voicings": [
       {
@@ -62482,7 +62482,7 @@
     "forte": "5-15",
     "interval_structure": "M3-M2-M3-m2-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -62856,7 +62856,7 @@
           "13",
           "b7"
         ],
-        "chord_symbol": "B+11(b9, 13)",
+        "chord_symbol": "Bsus7(#5, b9, 13)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -62937,7 +62937,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "D+11(#11)",
+        "chord_symbol": "Dsus7(#5, 9, #11)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -63067,7 +63067,7 @@
           "13",
           "maj7"
         ],
-        "chord_symbol": "B+maj7(b9, 11, 13)",
+        "chord_symbol": "Bsusmaj7(#5, b9, 13)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -63279,7 +63279,7 @@
           "6",
           "1"
         ],
-        "chord_symbol": "B+(b9, 11, 6)",
+        "chord_symbol": "Bsus(#5, b9, 6)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -63516,7 +63516,7 @@
           "b7",
           "addmaj7"
         ],
-        "chord_symbol": "B+11(b9, addmaj7)",
+        "chord_symbol": "Bsus7(#5, b9, addmaj7)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -63754,7 +63754,7 @@
           "b7",
           "1"
         ],
-        "chord_symbol": "B+11(b9)",
+        "chord_symbol": "Bsus7(#5, b9)",
         "bass_note": 11,
         "superset_collections": [
           "Phrygian",
@@ -63846,7 +63846,7 @@
           "#5",
           "13"
         ],
-        "chord_symbol": "D+11(13)",
+        "chord_symbol": "Dsus7(#5, 9, 13)",
         "bass_note": 2,
         "superset_collections": []
       },
@@ -63972,7 +63972,7 @@
           "maj7",
           "1"
         ],
-        "chord_symbol": "B+maj7(b9, 11)",
+        "chord_symbol": "Bsusmaj7(#5, b9)",
         "bass_note": 11,
         "superset_collections": []
       }
@@ -64277,7 +64277,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "Eb+(b9, 11, #11, 6)",
+        "chord_symbol": "Ebsus(#5, b9, #11, 6)",
         "bass_note": 3,
         "superset_collections": []
       },
@@ -65692,7 +65692,7 @@
           "#5",
           "6"
         ],
-        "chord_symbol": "C+(11, #11, 6)",
+        "chord_symbol": "Csus(#5, #11, 6)",
         "bass_note": 0,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -65920,7 +65920,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "C+11(#11)",
+        "chord_symbol": "Csus7(#5, #11)",
         "bass_note": 0,
         "superset_collections": [
           "Locrian"
@@ -66152,7 +66152,7 @@
           "#5",
           "maj7"
         ],
-        "chord_symbol": "C+maj7(11, #11)",
+        "chord_symbol": "Csusmaj7(#5, #11)",
         "bass_note": 0,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -66434,7 +66434,7 @@
           "4",
           "#11"
         ],
-        "chord_symbol": "E+(b9, 11, #11)",
+        "chord_symbol": "Esus(#5, b9, #11)",
         "bass_note": 4,
         "superset_collections": []
       },
@@ -68365,7 +68365,7 @@
           "13",
           "b7"
         ],
-        "chord_symbol": "C+11(13)",
+        "chord_symbol": "Csus7(#5, 13)",
         "bass_note": 0,
         "superset_collections": []
       },
@@ -68573,7 +68573,7 @@
           "13",
           "maj7"
         ],
-        "chord_symbol": "C+maj7(13)",
+        "chord_symbol": "Csusmaj7(#5, 13)",
         "bass_note": 0,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -68619,7 +68619,7 @@
           "#11",
           "#5"
         ],
-        "chord_symbol": "Eb+(6/9, 11, #11)",
+        "chord_symbol": "Ebsus(6/9, #5, #11)",
         "bass_note": 3,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -68799,7 +68799,7 @@
           "b7",
           "addmaj7"
         ],
-        "chord_symbol": "C+11(addmaj7)",
+        "chord_symbol": "Csus7(#5, addmaj7)",
         "bass_note": 0,
         "superset_collections": []
       },
@@ -69618,7 +69618,7 @@
     "forte": "5-6",
     "interval_structure": "TT-m2-m2-m3-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -69855,7 +69855,7 @@
           "#5",
           "13"
         ],
-        "chord_symbol": "Db+maj7(11, #11, 13)",
+        "chord_symbol": "Dbsusmaj7(#5, #11, 13)",
         "bass_note": 1,
         "superset_collections": [
           "Whole-Half Diminished"
@@ -70083,7 +70083,7 @@
           "#5",
           "b7"
         ],
-        "chord_symbol": "Db+11(#11, addmaj7)",
+        "chord_symbol": "Dbsus7(#5, #11, addmaj7)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -70701,7 +70701,7 @@
     "interval_structure": "TT-M2-m2-M2-m2",
     "pentatonic_reference": [
       "OCT 2,3 Pentatonic Subset",
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -71138,7 +71138,7 @@
     "forte": "5-4",
     "interval_structure": "TT-m3-m2-m2-m2",
     "pentatonic_reference": [
-      "Major Pentatonic 3 alterations"
+      "Major Pentatonic 2 alterations"
     ],
     "voicings": [
       {
@@ -71165,7 +71165,7 @@
           "13",
           "b7"
         ],
-        "chord_symbol": "Db+11(13, addmaj7)",
+        "chord_symbol": "Dbsus7(#5, 13, addmaj7)",
         "bass_note": 1,
         "superset_collections": []
       },
@@ -71800,7 +71800,7 @@
           "#5",
           "13"
         ],
-        "chord_symbol": "D+11(#11, 13)",
+        "chord_symbol": "Dsus7(#5, #11, 13)",
         "bass_note": 2,
         "superset_collections": []
       },
