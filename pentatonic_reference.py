@@ -260,10 +260,15 @@ def get_pentatonic_reference(prime_form, pcs_transposed_to_zero=None):
     else:
         references.extend([])
 
-    major_rotations = get_all_rotations(MAJOR_PENTATONIC_PRIME)
+    # Pitch classes encode enharmonic equivalence; compare each possible tonic
+    # without changing or respelling the set itself.
+    major_pentatonic_forms = [
+        {(pitch_class + tonic) % 12 for pitch_class in MAJOR_PENTATONIC_PRIME}
+        for tonic in range(12)
+    ]
     best_shared = 0
-    for major_rotation in major_rotations:
-        shared = len(set(prime_tuple) & set(major_rotation))
+    for major_form in major_pentatonic_forms:
+        shared = len(set(prime_tuple) & major_form)
         best_shared = max(best_shared, shared)
 
     alterations = 5 - best_shared

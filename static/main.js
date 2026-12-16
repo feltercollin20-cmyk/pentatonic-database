@@ -190,6 +190,10 @@ function getChordMidiSequence(bassName, chordSymbol) {
   else if (isDiminished && /^(?:°7|dim7)/.test(suffix)) intervals.push(9);
   else if (suffix.includes('7')) intervals.push(10);
   if (extensions.includes('addmaj7')) intervals.push(11);
+  if (isSuspended && extensions.includes('#5')) {
+    intervals = intervals.filter(interval => interval !== 7);
+    intervals.push(8);
+  }
 
   const bassMidi = 48 + bassPitchClass - (bassPitchClass > 5 ? 12 : 0);
   const chordNotes = [...new Set(intervals)].sort((a, b) => a - b).map(interval => bassMidi + interval);

@@ -8,7 +8,7 @@ class ChordSymbolTests(unittest.TestCase):
         voicing = get_chord_tones([0, 3, 5, 7, 9], 7)
 
         self.assertEqual(voicing['chord_tones'], ['4', '#5', 'b7', '1', '9'])
-        self.assertEqual(voicing['chord_symbol'], 'G+11')
+        self.assertEqual(voicing['chord_symbol'], 'Gsus7(#5, 9)')
 
     def test_suspended_seventh_without_augmented_fifth_stays_suspended(self):
         voicing = get_chord_tones([0, 5, 7, 10], 0)

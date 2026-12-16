@@ -180,7 +180,7 @@ def build_chord_symbol(bass_name, tone_names, seventh_type, has_major_3rd, has_m
 
     suspended = False
     if has_4:
-        if has_3rd or has_b3 or '#5' in tone_names:
+        if has_3rd or has_b3:
             tone_names = ['11' if t == '4' else t for t in tone_names]
         else:
             suspended = True
@@ -188,7 +188,7 @@ def build_chord_symbol(bass_name, tone_names, seventh_type, has_major_3rd, has_m
     is_dim = has_b3 and has_b5
     is_half_dim = has_b3 and has_b5 and seventh_type == 'b7'
     is_minor = has_b3 and not is_dim
-    is_augmented = has_aug_5th and not has_b3
+    is_augmented = has_aug_5th and not has_b3 and not has_perfect_5th and not suspended
     is_augmented_eleventh = is_augmented and '11' in tone_names and not has_3rd and not has_b3
 
     if is_dim:
@@ -230,6 +230,8 @@ def build_chord_symbol(bass_name, tone_names, seventh_type, has_major_3rd, has_m
         symbol += '7'
 
     extensions = []
+    if suspended and has_aug_5th:
+        extensions.append('#5')
     if is_half_dim:
         extensions.append('b5')
     elif has_b5 and not is_dim and not has_3rd and not suspended:

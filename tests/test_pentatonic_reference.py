@@ -12,6 +12,10 @@ class PentatonicReferenceTests(unittest.TestCase):
         refs = get_pentatonic_reference([0, 2, 4, 7, 9])
         self.assertNotIn('OCT 0,1 Pentatonic Subset', refs)
 
+    def test_set_282_has_one_major_pentatonic_alteration(self):
+        refs = get_pentatonic_reference([0, 1, 4, 6, 8], [0, 4, 6, 8, 11])
+        self.assertIn('Major Pentatonic 1 alteration', refs)
+
 
 if __name__ == '__main__':
     unittest.main()

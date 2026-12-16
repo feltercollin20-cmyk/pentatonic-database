@@ -11,8 +11,14 @@ Produces:
 
 import csv
 import json
+import os
+import posixpath
 import re
+import tempfile
 from pathlib import Path
+from xml.etree import ElementTree as ET
+from zipfile import ZipFile
+import xlsxwriter
 
 try:
     from docx import Document
@@ -187,6 +193,27 @@ def get_voicing_collections(voicing):
         if c not in deduped:
             deduped.append(c)
     return deduped
+
+
+def get_displayed_chord_symbol(voicing):
+    symbol = voicing.get("chord_symbol") or ""
+    chord_tones = voicing.get("chord_tones") or []
+    has_natural_nine = "9" in chord_tones
+    has_altered_nine = "b9" in chord_tones or "#9" in chord_tones
+
+    if not symbol or not has_natural_nine or not has_altered_nine:
+        return symbol
+
+    tone_order = ["b9", "9", "#9"]
+    nine_tones = [tone for tone in tone_order if tone in chord_tones]
+    base_symbol, opening, extension_text = symbol.rpartition("(")
+    if not opening or not extension_text.endswith(")"):
+        return symbol
+
+    extensions = [part.strip() for part in extension_text[:-1].split(",") if part.strip()]
+    other_extensions = [extension for extension in extensions if extension not in tone_order]
+    merged_extensions = nine_tones + other_extensions
+    return f"{base_symbol}({', '.join(merged_extensions)})" if merged_extensions else base_symbol
 
 
 def to_tex(text):
@@ -386,6 +413,193 @@ def write_excel_xml(path, workbook_title, sheets):
     path.write_text("".join(parts), encoding="utf-8")
 
 
+def write_excel_xlsx(path, workbook_title, sheets):
+    if path.exists():
+        refresh_existing_xlsx(path, sheets)
+        print(f"Refreshed {path} data while preserving workbook formatting")
+        return
+
+    workbook = xlsxwriter.Workbook(str(path))
+    workbook.set_properties({"title": workbook_title})
+    header_format = workbook.add_format({"bold": True, "bg_color": "#E6E6E6", "border": 1})
+
+    for sheet_name, headers, rows in sheets:
+        worksheet = workbook.add_worksheet(sheet_name)
+        worksheet.freeze_panes(1, 0)
+        worksheet.write_row(0, 0, headers, header_format)
+        for row_index, row in enumerate(rows, start=1):
+            worksheet.write_row(row_index, 0, row)
+        worksheet.autofilter(0, 0, len(rows), len(headers) - 1)
+        for column_index, header in enumerate(headers):
+            sample_width = max((len(str(row[column_index])) for row in rows[:200]), default=0)
+            worksheet.set_column(column_index, column_index, min(max(len(header), sample_width) + 2, 40))
+
+    workbook.close()
+
+
+def refresh_existing_xlsx(path, sheets):
+    main_ns = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
+    rel_ns = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+    package_rel_ns = "http://schemas.openxmlformats.org/package/2006/relationships"
+    xml_space = "http://www.w3.org/XML/1998/namespace"
+
+    def tag(local_name):
+        return f"{{{main_ns}}}{local_name}"
+
+    def column_index(cell_ref):
+        column = 0
+        for character in cell_ref:
+            if not character.isalpha():
+                break
+            column = column * 26 + ord(character.upper()) - ord("A") + 1
+        return column
+
+    def read_cell_value(cell, shared_strings):
+        cell_type = cell.get("t")
+        value = cell.find(tag("v"))
+        if cell_type == "s" and value is not None:
+            return shared_strings[int(value.text)]
+        if cell_type == "inlineStr":
+            return "".join(text.text or "" for text in cell.findall(f".//{tag('t')}"))
+        return value.text if value is not None else ""
+
+    def write_cell_value(cell, value, shared_string_indexes):
+        if cell.find(tag("f")) is not None:
+            raise ValueError(f"Refusing to overwrite formula in cell {cell.get('r')}")
+        for child in list(cell):
+            if child.tag in (tag("v"), tag("is")):
+                cell.remove(child)
+
+        if isinstance(value, (int, float)) and not isinstance(value, bool):
+            cell.attrib.pop("t", None)
+            cell.append(ET.Element(tag("v")))
+            cell[-1].text = str(value)
+            return
+
+        text = str(value)
+        shared_index = shared_string_indexes.get(text)
+        if shared_index is None:
+            shared_index = len(shared_strings)
+            shared_string_indexes[text] = shared_index
+            shared_strings.append(text)
+            string_item = ET.SubElement(shared_strings_root, tag("si"))
+            string_text = ET.SubElement(string_item, tag("t"))
+            if text[:1].isspace() or text[-1:].isspace():
+                string_text.set(f"{{{xml_space}}}space", "preserve")
+            string_text.text = text
+
+        cell.set("t", "s")
+        value_element = ET.SubElement(cell, tag("v"))
+        value_element.text = str(shared_index)
+
+    ET.register_namespace("", main_ns)
+    ET.register_namespace("r", rel_ns)
+
+    with ZipFile(path, "r") as source:
+        workbook_root = ET.fromstring(source.read("xl/workbook.xml"))
+        relationships_root = ET.fromstring(source.read("xl/_rels/workbook.xml.rels"))
+        relationship_targets = {
+            relationship.get("Id"): relationship.get("Target")
+            for relationship in relationships_root.findall(f"{{{package_rel_ns}}}Relationship")
+        }
+        worksheet_targets = {}
+        for sheet in workbook_root.findall(f"{tag('sheets')}/{tag('sheet')}"):
+            target = relationship_targets[sheet.get(f"{{{rel_ns}}}id")]
+            worksheet_targets[sheet.get("name")] = (
+                target.lstrip("/")
+                if target.startswith("/")
+                else posixpath.normpath(posixpath.join("xl", target))
+            )
+
+        shared_strings_root = ET.fromstring(source.read("xl/sharedStrings.xml"))
+        shared_strings = [
+            "".join(text.text or "" for text in item.findall(f".//{tag('t')}"))
+            for item in shared_strings_root.findall(tag("si"))
+        ]
+        shared_string_indexes = {}
+        for index, value in enumerate(shared_strings):
+            shared_string_indexes.setdefault(value, index)
+
+        updated_worksheets = {}
+        for sheet_name, headers, data_rows in sheets:
+            if sheet_name not in worksheet_targets:
+                raise ValueError(f"Workbook is missing the {sheet_name!r} sheet")
+            worksheet_path = worksheet_targets[sheet_name]
+            worksheet_root = ET.fromstring(source.read(worksheet_path))
+            sheet_data = worksheet_root.find(tag("sheetData"))
+            rows = sheet_data.findall(tag("row")) if sheet_data is not None else []
+            if len(rows) != len(data_rows) + 1:
+                raise ValueError(
+                    f"{sheet_name} has {len(rows) - 1} data rows; "
+                    f"expected {len(data_rows)}. Workbook left unchanged."
+                )
+
+            header_columns = {}
+            for cell in rows[0].findall(tag("c")):
+                header_columns[read_cell_value(cell, shared_strings)] = column_index(cell.get("r"))
+            missing_headers = [header for header in headers if header not in header_columns]
+            if missing_headers:
+                raise ValueError(f"{sheet_name} is missing expected columns: {missing_headers}")
+
+            for row_number, (row_element, data_row) in enumerate(zip(rows[1:], data_rows), start=2):
+                if int(row_element.get("r")) != row_number:
+                    raise ValueError(f"Unexpected row order in {sheet_name}; workbook left unchanged")
+                cells = {cell.get("r"): cell for cell in row_element.findall(tag("c"))}
+                for header, value in zip(headers, data_row):
+                    column = header_columns[header]
+                    column_letters = ""
+                    remainder = column
+                    while remainder:
+                        remainder, digit = divmod(remainder - 1, 26)
+                        column_letters = chr(ord("A") + digit) + column_letters
+                    cell_ref = f"{column_letters}{row_number}"
+                    cell = cells.get(cell_ref)
+                    if cell is None:
+                        cell = ET.Element(tag("c"), {"r": cell_ref})
+                        row_element.append(cell)
+                        cells[cell_ref] = cell
+                    write_cell_value(cell, value, shared_string_indexes)
+                row_element[:] = sorted(
+                    list(row_element),
+                    key=lambda element: column_index(element.get("r", "A0"))
+                    if element.tag == tag("c") else 10**9,
+                )
+
+            updated_worksheets[worksheet_path] = ET.tostring(
+                worksheet_root, encoding="utf-8", xml_declaration=True
+            )
+
+        string_reference_count = 0
+        for worksheet_path in worksheet_targets.values():
+            worksheet_root = (
+                ET.fromstring(updated_worksheets[worksheet_path])
+                if worksheet_path in updated_worksheets
+                else ET.fromstring(source.read(worksheet_path))
+            )
+            string_reference_count += sum(
+                cell.get("t") == "s"
+                for cell in worksheet_root.findall(f".//{tag('c')}")
+            )
+        shared_strings_root.set("count", str(string_reference_count))
+        shared_strings_root.set("uniqueCount", str(len(shared_strings)))
+        updated_worksheets["xl/sharedStrings.xml"] = ET.tostring(
+            shared_strings_root, encoding="utf-8", xml_declaration=True
+        )
+
+        with tempfile.NamedTemporaryFile(dir=path.parent, suffix=".xlsx", delete=False) as temporary_file:
+            temporary_path = Path(temporary_file.name)
+        try:
+            with ZipFile(temporary_path, "w") as destination:
+                for item in source.infolist():
+                    content = updated_worksheets.get(item.filename)
+                    if content is None:
+                        content = source.read(item.filename)
+                    destination.writestr(item, content)
+            os.replace(temporary_path, path)
+        finally:
+            temporary_path.unlink(missing_ok=True)
+
+
 def export_tables():
     EXPORT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -404,6 +618,7 @@ def export_tables():
 
     excel_single = EXPORT_DIR / "appendix_single_part_excel.xml"
     excel_two_part = EXPORT_DIR / "appendix_two_part_excel.xml"
+    excel_two_part_xlsx = EXPORT_DIR / "appendix_two_part_excel.xlsx"
 
     set_headers = [
         "Index",
@@ -493,6 +708,7 @@ def export_tables():
 
                 for voicing in voicings:
                     collections = join(get_voicing_collections(voicing))
+                    chord_symbol = get_displayed_chord_symbol(voicing)
                     vwriter.writerow([
                         idx,
                         prime,
@@ -500,7 +716,7 @@ def export_tables():
                         voicing.get("bass_name", ""),
                         voicing.get("inversion", ""),
                         join(voicing.get("chord_tones") or []),
-                        voicing.get("chord_symbol", ""),
+                        chord_symbol,
                         collections,
                     ])
                     voicing_rows.append([
@@ -510,7 +726,7 @@ def export_tables():
                         voicing.get("bass_name", ""),
                         voicing.get("inversion", ""),
                         join(voicing.get("chord_tones") or []),
-                        voicing.get("chord_symbol", ""),
+                        chord_symbol,
                         collections,
                     ])
                     single_rows.append([
@@ -526,7 +742,7 @@ def export_tables():
                         voicing.get("bass_name", ""),
                         voicing.get("inversion", ""),
                         join(voicing.get("chord_tones") or []),
-                        voicing.get("chord_symbol", ""),
+                        chord_symbol,
                         collections,
                     ])
 
@@ -629,6 +845,15 @@ def export_tables():
         ],
     )
 
+    write_excel_xlsx(
+        excel_two_part_xlsx,
+        "Appendix A and B Tables",
+        [
+            ("Appendix A", set_headers, sets_rows),
+            ("Appendix B", voicing_headers, voicing_rows),
+        ],
+    )
+
     print(f"Wrote {sets_csv}")
     print(f"Wrote {voicings_csv}")
     print(f"Wrote {sets_tex}")
@@ -641,6 +866,7 @@ def export_tables():
         print(f"Wrote {docx_two_part}")
     print(f"Wrote {excel_single}")
     print(f"Wrote {excel_two_part}")
+    print(f"Wrote {excel_two_part_xlsx}")
 
 
 if __name__ == "__main__":
