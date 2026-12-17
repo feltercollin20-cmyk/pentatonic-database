@@ -520,6 +520,29 @@ def refresh_existing_xlsx(path, sheets):
         for index, value in enumerate(shared_strings):
             shared_string_indexes.setdefault(value, index)
 
+        header_aliases = {
+            "Appendix A": {
+                "Set Index": "Index",
+                "Modern Gamut": "ModernGamut_PCsToC",
+                "Pitch Classes": "PitchClasses_TransposedTo0",
+                "Prime Form": "PrimeForm",
+                "Forte Number": "ForteNumber",
+                "Yamaguchi Set": "YamaguchiSet",
+                "Interval Structure": "IntervalStructure",
+                "Parent Pentatonic": "ParentPentatonic",
+                "Degrees Of Alteration": "DegreesOfAlteration",
+                "Degrees of Alteration": "DegreesOfAlteration",
+            },
+            "Appendix B": {
+                "Set Index": "SetIndex",
+                "Bass": "Bass",
+                "Scale Degree": "ScaleDegree",
+                "Chord Tones": "ChordTones",
+                "Chord Symbols": "ChordSymbols",
+                "Collections": "Collections",
+            },
+        }
+
         updated_worksheets = {}
         for sheet_name, headers, data_rows in sheets:
             if sheet_name not in worksheet_targets:
@@ -528,25 +551,41 @@ def refresh_existing_xlsx(path, sheets):
             worksheet_root = ET.fromstring(source.read(worksheet_path))
             sheet_data = worksheet_root.find(tag("sheetData"))
             rows = sheet_data.findall(tag("row")) if sheet_data is not None else []
-            if len(rows) != len(data_rows) + 1:
+
+            aliases = header_aliases.get(sheet_name, {})
+            header_row = None
+            header_row_position = None
+            header_columns = {}
+            for position, candidate_row in enumerate(rows[:20]):
+                candidate_columns = {}
+                for cell in candidate_row.findall(tag("c")):
+                    label = read_cell_value(cell, shared_strings)
+                    canonical = aliases.get(label)
+                    if canonical:
+                        candidate_columns[canonical] = column_index(cell.get("r"))
+                if candidate_columns:
+                    header_row = candidate_row
+                    header_row_position = position
+                    header_columns = candidate_columns
+                    break
+
+            if header_row is None:
+                raise ValueError(f"Could not find the manual header row in {sheet_name}; workbook left unchanged")
+
+            data_rows_found = rows[header_row_position + 1:]
+            if len(data_rows_found) != len(data_rows):
                 raise ValueError(
-                    f"{sheet_name} has {len(rows) - 1} data rows; "
+                    f"{sheet_name} has {len(data_rows_found)} data rows; "
                     f"expected {len(data_rows)}. Workbook left unchanged."
                 )
 
-            header_columns = {}
-            for cell in rows[0].findall(tag("c")):
-                header_columns[read_cell_value(cell, shared_strings)] = column_index(cell.get("r"))
-            missing_headers = [header for header in headers if header not in header_columns]
-            if missing_headers:
-                raise ValueError(f"{sheet_name} is missing expected columns: {missing_headers}")
-
-            for row_number, (row_element, data_row) in enumerate(zip(rows[1:], data_rows), start=2):
-                if int(row_element.get("r")) != row_number:
-                    raise ValueError(f"Unexpected row order in {sheet_name}; workbook left unchanged")
+            for row_element, data_row in zip(data_rows_found, data_rows):
+                row_number = int(row_element.get("r"))
                 cells = {cell.get("r"): cell for cell in row_element.findall(tag("c"))}
                 for header, value in zip(headers, data_row):
-                    column = header_columns[header]
+                    column = header_columns.get(header)
+                    if column is None:
+                        continue
                     column_letters = ""
                     remainder = column
                     while remainder:

@@ -16,6 +16,13 @@ class PentatonicReferenceTests(unittest.TestCase):
         refs = get_pentatonic_reference([0, 1, 4, 6, 8], [0, 4, 6, 8, 11])
         self.assertIn('Major Pentatonic 1 alteration', refs)
 
+    def test_missing_source_yamaguchi_variants_are_recoverable(self):
+        import add_yamaguchi
+
+        mapping = add_yamaguchi.read_yamaguchi_mapping()
+        self.assertEqual(mapping[(0, 3, 5, 7, 10)], '5-35(e)')
+        self.assertEqual(mapping[(0, 3, 5, 7, 11)], '5-30(e)')
+
 
 if __name__ == '__main__':
     unittest.main()

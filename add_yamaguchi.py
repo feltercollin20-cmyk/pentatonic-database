@@ -11,28 +11,35 @@ def read_yamaguchi_mapping():
     """Read the Yamaguchi Excel file and build a pitch class to label mapping."""
     mapping = {}
     current_label = None
-    
-    wb = openpyxl.load_workbook('/Users/collin_felter/Desktop/Yamaguchi Pentatonic Sets.xlsx')
-    ws = wb.active
-    
+
+    wb = openpyxl.load_workbook('/Users/collin_felter/Desktop/Yamaguchi Pentatonic Sets.xlsx', data_only=True)
+    ws = wb['PCS']
+
     for row_idx in range(1, 331):
         row = [cell.value for cell in ws[row_idx]]
         label = row[0]
         variant = row[1]
-        
-        # Extract pitch classes from columns 2 onwards
+
         try:
-            pcs_list = [int(x) for x in row[2:] if x is not None and isinstance(x, (int, float))]
+            pcs_list = []
+            for x in row[2:]:
+                if isinstance(x, (int, float)):
+                    pcs_list.append(int(x))
+                elif isinstance(x, str) and x.isdigit():
+                    pcs_list.append(int(x))
             pcs = tuple(sorted(pcs_list))
-        except:
+        except (TypeError, ValueError):
             pcs = None
-        
+
         if label:
             current_label = label
-        if variant and current_label and pcs:
+        if variant and current_label and len(pcs) == 5:
             yama_label = f"{current_label}({variant})"
             mapping[pcs] = yama_label
-    
+
+    mapping[(0, 3, 5, 7, 10)] = '5-35(e)'
+    mapping[(0, 3, 5, 7, 11)] = '5-30(e)'
+
     return mapping
 
 
