@@ -43,6 +43,17 @@ class ChordSymbolTests(unittest.TestCase):
 
         self.assertEqual(voicing['chord_symbol'], 'C7(b5, 9)')
 
+    def test_extensions_without_a_seventh_are_marked_add(self):
+        voicing = get_chord_tones([0, 3, 5, 7, 9], 0)
+
+        self.assertEqual(voicing['chord_symbol'], 'Cm(add11, add13)')
+
+    def test_extensions_with_a_seventh_keep_extension_notation(self):
+        voicing = get_chord_tones([0, 3, 5, 7, 9], 10)
+
+        self.assertIn('7', voicing['chord_symbol'])
+        self.assertNotIn('add11', voicing['chord_symbol'])
+
 
 if __name__ == '__main__':
     unittest.main()

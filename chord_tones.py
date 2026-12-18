@@ -163,6 +163,7 @@ def name_interval(interval, has_major_3rd, has_minor_3rd, has_fourth, has_perfec
 def build_chord_symbol(bass_name, tone_names, seventh_type, has_major_3rd, has_minor_3rd, has_perfect_5th, has_fourth, has_augmented_fifth):
     """Build a readable chord symbol from bass and tone names."""
     symbol = bass_name
+    has_seventh = seventh_type is not None
 
     has_3rd = '3' in tone_names
     has_b3 = 'b3' in tone_names
@@ -243,11 +244,11 @@ def build_chord_symbol(bass_name, tone_names, seventh_type, has_major_3rd, has_m
     if '#9' in tone_names:
         extensions.append('#9')
     if '11' in tone_names:
-        extensions.append('11')
+        extensions.append('11' if has_seventh else 'add11')
     if '#11' in tone_names:
         extensions.append('#11')
     if '13' in tone_names:
-        extensions.append('13')
+        extensions.append('13' if has_seventh else 'add13')
     if 'b13' in tone_names:
         extensions.append('b13')
     if '6' in tone_names and not seventh_type and '13' not in tone_names:

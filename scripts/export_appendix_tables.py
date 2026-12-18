@@ -421,18 +421,73 @@ def write_excel_xlsx(path, workbook_title, sheets):
 
     workbook = xlsxwriter.Workbook(str(path))
     workbook.set_properties({"title": workbook_title})
-    header_format = workbook.add_format({"bold": True, "bg_color": "#E6E6E6", "border": 1})
+
+    title_format = workbook.add_format({
+        "bold": True,
+        "font_name": "Garamond",
+        "font_size": 12,
+        "align": "left",
+        "valign": "vcenter",
+    })
+    header_format = workbook.add_format({
+        "bold": True,
+        "bg_color": "#E6E6E6",
+        "border": 1,
+        "align": "left",
+        "valign": "vcenter",
+        "text_wrap": True,
+    })
+    data_format = workbook.add_format({"valign": "top", "text_wrap": True})
+
+    presentation = {
+        "Appendix A": (
+            "Appendix A",
+            [
+                "Set Index", "Modern Gamut", "Pitch Classes", "Prime Form",
+                "Forte Number", "Yamaguchi Set", "Interval Structure",
+                "Parent Pentatonic", "Degrees Of Alteration",
+            ],
+            [7.7, 20.7, 28.7, 11.7, 13.7, 14.7, 19.7, 40.7, 21.7],
+        ),
+        "Appendix B": (
+            "Appendix B",
+            ["Set Index", "Bass", "Scale Degree", "Chord Tones", "Chord Symbols", "Collections"],
+            [10.7, 14.7, 13.7, 26.7, 26.7, 13.7],
+        ),
+    }
 
     for sheet_name, headers, rows in sheets:
+        title, manual_headers, widths = presentation[sheet_name]
+        if sheet_name == "Appendix B":
+            source_columns = {
+                "Set Index": 0,
+                "Bass": 3,
+                "Scale Degree": 4,
+                "Chord Tones": 5,
+                "Chord Symbols": 6,
+                "Collections": 7,
+            }
+            rows = [
+                [row[source_columns[header]] for header in manual_headers]
+                for row in rows
+            ]
+
         worksheet = workbook.add_worksheet(sheet_name)
-        worksheet.freeze_panes(1, 0)
-        worksheet.write_row(0, 0, headers, header_format)
-        for row_index, row in enumerate(rows, start=1):
-            worksheet.write_row(row_index, 0, row)
-        worksheet.autofilter(0, 0, len(rows), len(headers) - 1)
-        for column_index, header in enumerate(headers):
-            sample_width = max((len(str(row[column_index])) for row in rows[:200]), default=0)
-            worksheet.set_column(column_index, column_index, min(max(len(header), sample_width) + 2, 40))
+        worksheet.set_row(0, 47)
+        worksheet.set_row(1, 32)
+        worksheet.write_row(0, 0, [title], title_format)
+        worksheet.write_row(1, 0, manual_headers, header_format)
+        worksheet.freeze_panes(2, 0)
+        worksheet.autofilter(1, 0, len(rows) + 1, len(manual_headers) - 1)
+
+        for row_index, row in enumerate(rows, start=2):
+            worksheet.set_row(row_index, 16)
+            worksheet.write_row(row_index, 0, row, data_format)
+
+        for column_index, width in enumerate(widths):
+            worksheet.set_column(column_index, column_index, width)
+
+        worksheet.hide_gridlines(2)
 
     workbook.close()
 
